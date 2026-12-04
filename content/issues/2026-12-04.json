@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "issue_no": "考古-周刊 · 2026-12-04",
+  "period": "2026-11-27 — 2026-12-04",
+  "source_window": {
+    "start": "2026-11-27",
+    "end": "2026-12-04",
+    "start_at": "2026-11-27T12:00:00+08:00",
+    "end_at": "2026-12-04T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "start_exclusive": true,
+    "end_inclusive": true
+  },
+  "intro": "本期编选在固定周度窗口内公布的考古材料与研究。",
+  "is_sample": false,
+  "records": [
+    {
+      "id": "427b88454f2d30fe",
+      "title": "Editorial: Archaeological theory in a complex world",
+      "doi": "10.15184/aqy.2026.10474",
+      "authors": "Robin Skeates",
+      "published_date": "2026-12-01",
+      "url": "https://doi.org/10.15184/aqy.2026.10474",
+      "publication": "Antiquity，2026-12-01",
+      "headline": "复杂社会须说明所指",
+      "core": "Robin Skeates从2026年7月在中国Northwest University举行的会议“Ancient foodways and social complexity”写起。讨论中国北方新石器时代晚期至青铜时代早期（约公元前第三个千年末到第二个千年之初）的论文，借“社会复杂化”和食物研究来说明早期复杂社会的组织与发展，并具体涉及劳动分配、烹饪、酿造、宴饮和饮酒。有的题名使用social complexity或complex society，多数与会者却没有界定或讨论这两个概念。他在闭幕讨论中提出，这两个用语几乎失去了具体含义，考察社会关系的差异与变动可能更有用。他事后反省，自己当时或许不该停留在语义指摘，而应推动进一步讨论，弄清中国考古学的术语和思想传统与他自己的传统有何不同、又有何相近。\n\n参观Shaanxi黄土高原、Yellow River支流附近的Shimao之后，他把上述批评放回这个遗址上重新考虑。他记述遗址范围扩大到425公顷。外城墙及相关特殊埋藏被视为大约公元前2000年中国北方出现社会分层和早期政体的实物证据；金字塔形高台建筑之外，则辨认出较简陋的洞穴和半地穴居址。他写明，自己并没有把现场认作“城市”和“宫殿”，也没有被带去看一般居民的住处。这次参观仍留给他一个强烈印象：这是一个动态、人口众多、高度有序且不平等的社会，精英对人和资源的支配力相当大。因此他认为，在这一具体情境里，social complexity和complex society仍可能保留解释力。约公元前2000年，Shimao及其他黄土高原遗址构成中国政治与经济的核心区域，而不是传统所说的中原；他把这一论证明确归于Jaang Li等人2018年的文章。\n\n他接着把这两个用语放回理论史。社会复杂化、复杂社会以及酋邦、国家、文明等分类虽有19世纪的前史，但主要来自20世纪50至70年代的北美人类学。各地今天的用法差别很大，有时不加定义，结果仍可能把古代社会排成社会复杂化的进化阶梯，并用财富分化、城市、手工业专门化、大型墓葬等特征清单来刻画。他写道，四十多年来已有学者把社会秩序、复杂化与等级、分层拆开；据此他认为，墓葬实践和象征不应再被直接看成生前社会实况和个人身份的反映。他根据2026年8月雅典欧洲考古学家协会会议的论文作了若干概括，其中包括群体的异质性、自下而上的决策，以及创新并未导向社会复杂化的情形。他部分接受Oliver Harris、Rachel Crellin和Craig Cipolla的看法：考古学始终带有理论，使用概念时必须写明思想来源。他引用Michael Rowlands的批评：从简单到复杂的宏大叙事是一种主导性意识形态，把当代世界史前史的书写组织成偏向现代化精神、并以西方为优先。由此他认为难题是双向的：既要承认英美人类学理论的限度，也要讨论中国考古学自身的思想，也包括他所感到的一种愿望，即年轻一代希望大家把理论模型建得更简明，也更能实际使用。",
+      "significance": "按他的论证，写出“复杂社会”之前要先说明这个词在手头材料中指什么，并交代概念来自哪一种理论，而不能把它当作进化阶梯上的现成一级。墓葬是否丰厚、家户财富是否悬殊，也不应直接当成生前等级。他引用的讨论不再把葬仪和象征直接看成生前社会实况，而主张对相关的社会过程、实践、关系和意义作更细致的解释。他反对用同一份特征清单把社会排上复杂化的阶梯，并要求按具体材料和情境判断所用概念的长处和限度。",
+      "period": "考古学理论",
+      "kind": "研究论文",
+      "material_type": "期刊编辑部文章",
+      "field": "考古学理论",
+      "source_status": "已核对全文",
+      "limits": "核读Cambridge Core页面所载编辑部文章HTML全文（Antiquity第100卷第414期，第1501–1514页，在线日期2026-12-01）。该页注明没有独立摘要。文中Shimao的建筑与遗物、Jaang Li等人2018年的论点，以及作者提到的同期论文，均只按Skeates的转述理解，未另核那些原报告。未把他对中国考古学科政治环境的评语写入正文。",
+      "evidence": [
+        "资料公布日期为2026-12-01；按其实际发表日期收录。在线日期取自Cambridge Core页面的citation_online_date，该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：期刊编辑部文章全文。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-04",
+        "generated_at": "2026-12-04T12:28:50+08:00"
+      },
+      "claims": [
+        {
+          "text": "复杂社会须说明所指",
+          "supports": [
+            {
+              "quote": "without clear definition, qualification or awareness of their conceptual biographies",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "explicit about the sources of the ideas that we use",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            }
+          ]
+        },
+        {
+          "text": "Robin Skeates从2026年7月在中国Northwest University举行的会议“Ancient foodways and social complexity”写起。讨论中国北方新石器时代晚期至青铜时代早期（约公元前第三个千年末到第二个千年之初）的论文，借“社会复杂化”和食物研究来说明早期复杂社会的组织与发展，并具体涉及劳动分配、烹饪、酿造、宴饮和饮酒。有的题名使用social complexity或complex society，多数与会者却没有界定或讨论这两个概念。他在闭幕讨论中提出，这两个用语几乎失去了具体含义，考察社会关系的差异与变动可能更有用。他事后反省，自己当时或许不该停留在语义指摘，而应推动进一步讨论，弄清中国考古学的术语和思想传统与他自己的传统有何不同、又有何相近。",
+          "supports": [
+            {
+              "quote": "Ancient foodways and social complexity",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "Northwest University, China",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "late third and early second millennia BCE",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "labour allocation, cooking and brewing, feasting and alcohol consumption",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "most participants steered clear of defining or discussing these major archaeological concepts",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "these terms had become almost meaningless and that consideration of social dynamics and variability might be more fruitful",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "I now wonder if",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "what makes Chinese archaeological terms and traditions of thought different from, and similar to, my own",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            }
+          ]
+        },
+        {
+          "text": "参观Shaanxi黄土高原、Yellow River支流附近的Shimao之后，他把上述批评放回这个遗址上重新考虑。他记述遗址范围扩大到425公顷。外城墙及相关特殊埋藏被视为大约公元前2000年中国北方出现社会分层和早期政体的实物证据；金字塔形高台建筑之外，则辨认出较简陋的洞穴和半地穴居址。他写明，自己并没有把现场认作“城市”和“宫殿”，也没有被带去看一般居民的住处。这次参观仍留给他一个强烈印象：这是一个动态、人口众多、高度有序且不平等的社会，精英对人和资源的支配力相当大。因此他认为，在这一具体情境里，social complexity和complex society仍可能保留解释力。约公元前2000年，Shimao及其他黄土高原遗址构成中国政治与经济的核心区域，而不是传统所说的中原；他把这一论证明确归于Jaang Li等人2018年的文章。",
+          "supports": [
+            {
+              "quote": "expanded to enclose a vast area of 425ha",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "social stratification and early polities had emerged in northern China by around 2000 BCE",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "humbler cave and semi-subterranean dwellings have been identified beyond the pyramid complex",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "I did not recognise a ‘city’ and ‘palace’",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "was not shown the places where commoners dwelt",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "strong impression of a dynamic, populous, highly ordered and unequal society",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "power over people and resources was substantial",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "could potentially retain some valency in this particular archaeological context",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "Jaang Li and colleagues argued persuasively",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "not the Central Plain",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            }
+          ]
+        },
+        {
+          "text": "他接着把这两个用语放回理论史。社会复杂化、复杂社会以及酋邦、国家、文明等分类虽有19世纪的前史，但主要来自20世纪50至70年代的北美人类学。各地今天的用法差别很大，有时不加定义，结果仍可能把古代社会排成社会复杂化的进化阶梯，并用财富分化、城市、手工业专门化、大型墓葬等特征清单来刻画。他写道，四十多年来已有学者把社会秩序、复杂化与等级、分层拆开；据此他认为，墓葬实践和象征不应再被直接看成生前社会实况和个人身份的反映。他根据2026年8月雅典欧洲考古学家协会会议的论文作了若干概括，其中包括群体的异质性、自下而上的决策，以及创新并未导向社会复杂化的情形。他部分接受Oliver Harris、Rachel Crellin和Craig Cipolla的看法：考古学始终带有理论，使用概念时必须写明思想来源。他引用Michael Rowlands的批评：从简单到复杂的宏大叙事是一种主导性意识形态，把当代世界史前史的书写组织成偏向现代化精神、并以西方为优先。由此他认为难题是双向的：既要承认英美人类学理论的限度，也要讨论中国考古学自身的思想，也包括他所感到的一种愿望，即年轻一代希望大家把理论模型建得更简明，也更能实际使用。",
+          "supports": [
+            {
+              "quote": "have nineteenth-century antecedents",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "North American anthropological perspectives of the 1950s, 1960s and 1970s",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "reduced to steps on an evolutionary scale of social complexity",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "decoupled social order and complexity from social hierarchy and stratification",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "should no longer be viewed as direct reflections of lived social realities and individual identities",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "situations where innovation does not result in social complexity",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "partially persuaded",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "archaeology is always theoretical",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "explicit about the sources of the ideas that we use",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "The meta-narrative of simple to complex is a dominant ideology",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "in favour of a modernizing ethos and the primacy of the West",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "The challenge runs both ways",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "apparent desire",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "less intricate, more straightforward and useable theoretical models",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            }
+          ]
+        },
+        {
+          "text": "按他的论证，写出“复杂社会”之前要先说明这个词在手头材料中指什么，并交代概念来自哪一种理论，而不能把它当作进化阶梯上的现成一级。墓葬是否丰厚、家户财富是否悬殊，也不应直接当成生前等级。他引用的讨论不再把葬仪和象征直接看成生前社会实况，而主张对相关的社会过程、实践、关系和意义作更细致的解释。他反对用同一份特征清单把社会排上复杂化的阶梯，并要求按具体材料和情境判断所用概念的长处和限度。",
+          "supports": [
+            {
+              "quote": "without clear definition, qualification or awareness of their conceptual biographies",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "reduced to steps on an evolutionary scale of social complexity",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "should no longer be viewed as direct reflections of lived social realities and individual identities",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "proposing more nuanced interpretations of complex sociopolitical processes, practices, relations and meanings",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "relative to our various research environments and data",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            },
+            {
+              "quote": "their relative strengths and limits",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/editorial-archaeological-theory-in-a-complex-world/AB883A0ACF0CD8E2AE817220EDFC8228",
+              "source_hash": "cd1c6308cd6173b5afb0f5cb718a9a1d6be275327abca570138b317388e6e9c9"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-04T12:28:59+08:00",
+        "record_digest": "f3c4eab1552a240e5aa089674250358b07730d00c1eced8c31ccedfda9e852ea",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Cambridge Core全文复核。闭幕讨论中“几乎失去含义”保持为当时意见，会后“I now wonder if”写成“或许”，参观Shimao之后只保留“仍可能”有解释力。普通居址按“未被带去看”表述。公元前2000年的分层保持“被视为”。黄土高原与中原的判断明确归于Jaang Li等人2018年。进化阶梯保留“可能”，墓葬“不应再”不写成学界已完成的转变。Rowlands的意识形态与西方优先、年轻一代愿望的“apparent”均未升格。未把博物馆的都城与“东亚最大石城”表述写成已证实结论，也未把作者对中国考古学科政治环境的评语写入正文。"
+      }
+    }
+  ]
+}
