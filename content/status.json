@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-11",
   "state": "published",
   "mode": "reviewed_drafts",
   "source_window": {
-    "start": "2026-11-27",
-    "end": "2026-12-04",
-    "start_at": "2026-11-27T12:00:00+08:00",
-    "end_at": "2026-12-04T12:00:00+08:00",
+    "start": "2026-12-04",
+    "end": "2026-12-11",
+    "start_at": "2026-12-04T12:00:00+08:00",
+    "end_at": "2026-12-11T12:00:00+08:00",
     "timezone": "Asia/Shanghai",
     "start_exclusive": true,
     "end_inclusive": true
   },
-  "candidates": 4177,
-  "qualified_recommendations": 1,
-  "published": 1,
+  "candidates": 3972,
+  "qualified_recommendations": 3,
+  "published": 3,
   "warnings": [
     "公众号「北京大学考古文博学院」仅作搜索补充，尚未核完账号列表：ValueError: 页面未识别到有效搜索结果",
     "公众号「东南文化」仅作搜索补充，尚未核完账号列表：ValueError: 页面未识别到有效搜索结果",
@@ -67,7 +67,6 @@
     "Crossref comparative archaeology China: partial (page_budget)",
     "Crossref Chinese archaeology: partial (page_budget)",
     "Crossref China archaeological excavation: partial (page_budget)",
-    "Crossref Journal of Archaeological Method and Theory: partial (page_budget)",
     "Crossref World Archaeology: partial (page_budget)",
     "OPENALEX_API_KEY未配置，未检索OpenAlex",
     "文物出版社工作动态：覆盖尚未核完（no_verified_next_link）",
@@ -226,16 +225,16 @@
     {
       "source": "Crossref",
       "query": "考古学报",
-      "pages": 2,
-      "retrieved": 130,
+      "pages": 1,
+      "retrieved": 23,
       "status": "complete",
       "reason": "response_exhausted"
     },
     {
       "source": "Crossref",
       "query": "考古与文物",
-      "pages": 2,
-      "retrieved": 115,
+      "pages": 1,
+      "retrieved": 21,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -251,7 +250,7 @@
       "source": "Crossref",
       "query": "文物",
       "pages": 1,
-      "retrieved": 80,
+      "retrieved": 6,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -267,7 +266,7 @@
       "source": "Crossref",
       "query": "Early China",
       "pages": 2,
-      "retrieved": 191,
+      "retrieved": 108,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -275,7 +274,7 @@
       "source": "Crossref",
       "query": "Antiquity",
       "pages": 1,
-      "retrieved": 24,
+      "retrieved": 12,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -283,7 +282,7 @@
       "source": "Crossref",
       "query": "Journal of Archaeological Science",
       "pages": 1,
-      "retrieved": 15,
+      "retrieved": 0,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -291,15 +290,15 @@
       "source": "Crossref",
       "query": "Archaeometry",
       "pages": 1,
-      "retrieved": 7,
+      "retrieved": 3,
       "status": "complete",
       "reason": "response_exhausted"
     },
     {
       "source": "Crossref",
       "query": "Journal of Field Archaeology",
-      "pages": 2,
-      "retrieved": 136,
+      "pages": 1,
+      "retrieved": 57,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -307,23 +306,23 @@
       "source": "Crossref",
       "query": "南方文物",
       "pages": 1,
-      "retrieved": 80,
+      "retrieved": 6,
       "status": "complete",
       "reason": "response_exhausted"
     },
     {
       "source": "Crossref",
       "query": "Journal of Archaeological Method and Theory",
-      "pages": 5,
-      "retrieved": 500,
-      "status": "partial",
-      "reason": "page_budget"
+      "pages": 3,
+      "retrieved": 243,
+      "status": "complete",
+      "reason": "response_exhausted"
     },
     {
       "source": "Crossref",
       "query": "东南文化",
       "pages": 1,
-      "retrieved": 85,
+      "retrieved": 6,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -339,7 +338,7 @@
       "source": "Crossref",
       "query": "中原文物",
       "pages": 1,
-      "retrieved": 96,
+      "retrieved": 14,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -354,8 +353,8 @@
     {
       "source": "Crossref",
       "query": "Cambridge Archaeological Journal",
-      "pages": 2,
-      "retrieved": 179,
+      "pages": 1,
+      "retrieved": 38,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -363,7 +362,7 @@
       "source": "Crossref",
       "query": "Journal of Anthropological Archaeology",
       "pages": 1,
-      "retrieved": 17,
+      "retrieved": 0,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -371,7 +370,7 @@
       "source": "Crossref",
       "query": "敦煌研究",
       "pages": 1,
-      "retrieved": 59,
+      "retrieved": 4,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -432,8 +431,8 @@
   ],
   "message": "已发布完成复核的新刊期。",
   "latest_issue": {
-    "id": "2026-12-04",
-    "records": 1,
-    "window": "2026-11-27 — 2026-12-04"
+    "id": "2026-12-11",
+    "records": 3,
+    "window": "2026-12-04 — 2026-12-11"
   }
 }

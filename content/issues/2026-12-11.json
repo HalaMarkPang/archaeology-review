@@ -1,0 +1,641 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "issue_no": "考古-周刊 · 2026-12-11",
+  "period": "2026-12-04 — 2026-12-11",
+  "source_window": {
+    "start": "2026-12-04",
+    "end": "2026-12-11",
+    "start_at": "2026-12-04T12:00:00+08:00",
+    "end_at": "2026-12-11T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "start_exclusive": true,
+    "end_inclusive": true
+  },
+  "intro": "本期编选在固定周度窗口内公布的考古材料与研究。",
+  "is_sample": false,
+  "records": [
+    {
+      "id": "7f703da9acae1494",
+      "title": "Assessment of Deterioration in Large‐Scale In Situ Wooden Foundations at the Jizhong Archaeological Site, Zhejiang, China",
+      "doi": "10.1111/arcm.70267",
+      "authors": "Wenyan Mi, Hongya Shi, Jiantong Ding, Shuaikun Ge, Yifeng Lou, Peng Luo, Longbin Li, Quanchao Zhang, Shaowu Lv",
+      "publication": "Archaeometry，2026-12-06",
+      "published_date": "2026-12-06",
+      "url": "https://doi.org/10.1111/arcm.70267",
+      "headline": "饱水木构分两段朽变",
+      "core": "浙江Jizhong遗址的大型原位木构基础，年代为2500 bp，在一面敞开的棚下已经暴露2年。木材仍保持宏观外形，内部却严重降解：多糖明显流失，纤维素结晶度从新鲜木材的62.7%降到10.0%–34.4%，次生壁变薄并出现穿孔，充填的矿物与方解石和石英相符。地下水含较高的钙离子、硫酸根和碳酸氢根。棚内温度随季节波动，冬季约0°C至25°C，夏季约20°C至40°C，木材含水率降到18%–60%。分离到的可培养真菌有4类，其中包括能分解纤维素的Alternaria destruens和Penicillium sp.。作者把朽变解释为两段叠合的过程：埋藏阶段的细菌侵蚀之上，叠加上出土后由水分和氧气波动推动的真菌滋生。",
+      "significance": "结晶度下降、次生壁穿孔，以及与方解石和石英相符的矿物充填，说明这些木构在外形还在的时候，内部已经严重受损。含水率降到18%–60%，再加上能分解纤维素的真菌，被作者用来说明敞棚里的干湿交替和氧气进入仍在推动出土后的生物劣化。按作者的解释，朽变分成两段：埋藏期的细菌侵蚀在先，出土后的真菌滋生叠在其后。这些测量被写成判断此类原位木构保护风险的诊断依据。",
+      "period": "商周",
+      "kind": "研究论文",
+      "material_type": "期刊论文公开摘要",
+      "field": "科技考古",
+      "source_status": "已核对公开摘要",
+      "limits": "仅核对Crossref收录的公开摘要，未见Wiley全文。摘要把遗址写作Jizhong，未给出中文地名，正文不予译写。年代只写摘要中的2500 bp；按碳十四惯例，这是距1950年2500年，约当公元前6世纪，故归入商周。摘要未写王朝或考古学文化名称。",
+      "evidence": [
+        "发表日期为2026-12-06，该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：公开摘要。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-11",
+        "generated_at": "2026-12-11T12:23:45+08:00"
+      },
+      "claims": [
+        {
+          "text": "饱水木构分两段朽变",
+          "supports": [
+            {
+              "quote": "showed severe internal degradation",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "two‐stage coupled pathway",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            }
+          ]
+        },
+        {
+          "text": "浙江Jizhong遗址的大型原位木构基础，年代为2500 bp，在一面敞开的棚下已经暴露2年。木材仍保持宏观外形，内部却严重降解：多糖明显流失，纤维素结晶度从新鲜木材的62.7%降到10.0%–34.4%，次生壁变薄并出现穿孔，充填的矿物与方解石和石英相符。地下水含较高的钙离子、硫酸根和碳酸氢根。棚内温度随季节波动，冬季约0°C至25°C，夏季约20°C至40°C，木材含水率降到18%–60%。分离到的可培养真菌有4类，其中包括能分解纤维素的Alternaria destruens和Penicillium sp.。作者把朽变解释为两段叠合的过程：埋藏阶段的细菌侵蚀之上，叠加上出土后由水分和氧气波动推动的真菌滋生。",
+          "supports": [
+            {
+              "quote": "dated to 2500 bp and exposed under an open‐sided shelter for 2 years",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "retained macroscopic form but showed severe internal degradation",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "pronounced polysaccharide depletion",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "cellulose crystallinity decreasing from 62.7% (fresh wood) to 10.0%–34.4%",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "secondary‐wall thinning and perforation",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "mineral infilling consistent with calcite and quartz",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "Groundwater contained high Ca 2+ (111.7 mg/L), SO4 2− (149.2 mg/L) and HCO3 − (152.6 mg/L)",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "winter ~0°C–25°C; summer ~20°C–40°C",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "wood moisture dropped to 18%–60%",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "Four cultivable fungal taxa were isolated, including cellulolytic Alternaria destruens and Penicillium sp.",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "burial‐phase bacterial erosion superimposed by post‐excavation fungal colonization driven by moisture and oxygen fluctuations",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            }
+          ]
+        },
+        {
+          "text": "结晶度下降、次生壁穿孔，以及与方解石和石英相符的矿物充填，说明这些木构在外形还在的时候，内部已经严重受损。含水率降到18%–60%，再加上能分解纤维素的真菌，被作者用来说明敞棚里的干湿交替和氧气进入仍在推动出土后的生物劣化。按作者的解释，朽变分成两段：埋藏期的细菌侵蚀在先，出土后的真菌滋生叠在其后。这些测量被写成判断此类原位木构保护风险的诊断依据。",
+          "supports": [
+            {
+              "quote": "cellulose crystallinity decreasing from 62.7% (fresh wood) to 10.0%–34.4%",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "secondary‐wall thinning and perforation",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "mineral infilling consistent with calcite and quartz",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "wood moisture dropped to 18%–60%",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "indicating wet–dry cycling and oxygen ingress",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "cellulolytic Alternaria destruens and Penicillium sp.",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "burial‐phase bacterial erosion superimposed by post‐excavation fungal colonization",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            },
+            {
+              "quote": "diagnostic basis for risk‐informed in situ conservation",
+              "url": "https://doi.org/10.1111/arcm.70267",
+              "source_hash": "faa03be4c79ed5c87f08b53eb4aa89dbc369acdbedf556a8ef2ddcc8021bf56c"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-11T12:25:56+08:00",
+        "record_digest": "6ca1f0e4cc54b2e0cf6ffc3219dc6c5255635a88c7da559d63f6a79025e2469e",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Crossref公开摘要复核。标题改为“分两段朽变”，避免读成两段都发生在出土之后。正文保留2500 bp，不改写成王朝。结晶度、矿物、含水率、真菌和两段过程均按摘要措辞，方解石与石英保持“相符”。未见Wiley全文，不补写摘要没有的遗址现象。"
+      }
+    },
+    {
+      "id": "06d15a541980b17f",
+      "title": "Lead isotope analyses reconstruct metal flows out of Xichengyi, an early centre of metal production in China",
+      "doi": "10.15184/aqy.2026.10489",
+      "authors": "Guoke Chen, Shanjia Zhang, Limin Huan, Xinrui Xie, A. Mark Pollard, Chris Gosden, Ruiliang Liu",
+      "publication": "Antiquity，2026-12-09",
+      "published_date": "2026-12-09",
+      "url": "https://doi.org/10.15184/aqy.2026.10489",
+      "headline": "西城驿铜器主要来自本地",
+      "core": "Guoke Chen、Shanjia Zhang、Limin Huan、Ruiliang Liu等人报告河西走廊中部西城驿文化的铅同位素，样品为矿石、炉渣和铜器，共163件。西城驿遗址面积约350000平方米，分三期：第一期公元前2100至2000年，相当于Majiayao文化的Late Machang阶段；第二期公元前2000至1700年，为西城驿文化；第三期公元前1700至1500年，与Siba文化有关。2010至2013年的发掘揭露了1350平方米以上。作者称这里是目前中国已知最早的、有明确年代的采矿与冶炼遗存。第二期成品大多是纯铜，作者认为这很可能是因为冶炼了品质较高的氧化铜矿，同时也见到砷铜、锡青铜和锑铜；第三期更加依赖砷铜。整个序列都没有铅合金。器物和金属珠里的铅，作者认为更可能来自铜料中的杂质。\n\n成品的铅同位素都落在矿石和金属珠的范围之内，作者据此认为这些铜器使用的是本地铜料。多数比值集中在较窄的区间，而具有这一特征的铜矿在中国很多地方都有，作者认为它对判断产地帮助有限。河西走廊其他遗址与西城驿只有一部分重叠。作者认为，重叠加上器类、合金和加工技术的相似，使至少一部分铜从西城驿矿区流到走廊其他地点成为可能。作者又写道，金属如果从西城驿流出，数量也很可能不大，因为铅同位素的差异表明还有其他来源可供利用。作者并写明，公元前2100至1500年，西城驿不是河西走廊各社区的唯一铜源。\n\n向西的Tianshanbeilu，铅同位素与西城驿差别明显。作者认为，现有铅同位素比较没有给出多少西城驿铜料出现在Tianshanbeilu范围内的证据。Tianshanbeilu四个阶段都以锡青铜为主，西城驿的加工则依靠纯铜、砷铜和砷青铜，向西的陶器和石器交流并没有伴随原料或铜器成品的移动。向东，位于Loess Plateau北部、距离河西走廊中部1000公里以上的Shimao，有三件铜器的同位素与西城驿矿石中较特殊的放射性成因铅相符。作者在结论中写，这可能说明河西走廊的铜在公元前二千纪早期进入了更广的流通；他们同时写明，这一特征只出现在西城驿数据的一部分里，表生过程也可能形成相似的比值。对照后来商代在Erligang和Anyang用含铅青铜的通行配方大量铸造礼器，作者认为公元前二千纪初的铜器生产规模小得多，也更本地、更不统一，远距离交换的材料数量不大。",
+      "significance": "成品与矿石、金属珠的铅同位素范围重合，使西城驿铜器主要用本地矿料铸造这一判断可以对照具体比值来核对。作者写明，西城驿不是公元前2100至1500年河西各社区的唯一铜源，外流也很可能数量有限。Shimao的三件铜器落入较少见的放射性成因铅范围，使河西铜料是否向东到达Loess Plateau有了可核对的样品；作者用的是“可能”，并说明该特征只占数据的一部分，表生过程也可能产生相近比值。",
+      "period": "新石器",
+      "kind": "研究论文",
+      "material_type": "期刊论文全文",
+      "field": "科技考古",
+      "source_status": "已核对全文",
+      "limits": "核读Cambridge Core开放获取HTML全文及该页中文摘要。西城驿、河西走廊用中文摘要的名称；Majiayao、Late Machang、Siba、Tianshanbeilu、Shimao、Erligang、Anyang在所读中文材料里没有汉字，保留原文拼写。三期年代为公元前2100至1500年，作者拿它与商代大规模铸铜对照。本刊时代组没有青铜时代早期一档，龙山等公元前二千纪初的材料归在新石器，故时期作新石器，专业领域作科技考古。在线附录中的矿石清单和全部数据表未逐条写入正文。",
+      "evidence": [
+        "在线日期为2026-12-09，取自Cambridge Core页面的citation_online_date。该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：开放获取论文全文。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-11",
+        "generated_at": "2026-12-11T12:23:45+08:00"
+      },
+      "claims": [
+        {
+          "text": "西城驿铜器主要来自本地",
+          "supports": [
+            {
+              "quote": "produced using locally sourced copper",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "local metal production and use in the early second millennium BC",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            }
+          ]
+        },
+        {
+          "text": "Guoke Chen、Shanjia Zhang、Limin Huan、Ruiliang Liu等人报告河西走廊中部西城驿文化的铅同位素，样品为矿石、炉渣和铜器，共163件。西城驿遗址面积约350000平方米，分三期：第一期公元前2100至2000年，相当于Majiayao文化的Late Machang阶段；第二期公元前2000至1700年，为西城驿文化；第三期公元前1700至1500年，与Siba文化有关。2010至2013年的发掘揭露了1350平方米以上。作者称这里是目前中国已知最早的、有明确年代的采矿与冶炼遗存。第二期成品大多是纯铜，作者认为这很可能是因为冶炼了品质较高的氧化铜矿，同时也见到砷铜、锡青铜和锑铜；第三期更加依赖砷铜。整个序列都没有铅合金。器物和金属珠里的铅，作者认为更可能来自铜料中的杂质。",
+          "supports": [
+            {
+              "quote": "源于河西走廊中部西城驿文化 163 件冶金遗物",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "163 metallurgical samples",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "covers approximately 350 000m 2",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "phase I (2100–2000 BC, corresponding to the Late Machang period of the Majiayao culture); phase II (2000–1700 BC, the Xichengyi culture); and phase III (1700–1500 BC, associated with the Siba culture)",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "exposed more than 1350m 2",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "earliest securely dated mining and smelting complex in China",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "finished objects are largely pure copper, probably due to the smelting of high-quality copper oxide, though arsenical copper, tin bronze and antimonial copper are also identified",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "Phase III then saw an increasing dependence on arsenical copper",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "Leaded alloys are absent throughout the sequence",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "likely to derive from an impurity within the copper",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "该文化目前是中国已知最早的有明确年代的采矿与冶炼遗存",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            }
+          ]
+        },
+        {
+          "text": "成品的铅同位素都落在矿石和金属珠的范围之内，作者据此认为这些铜器使用的是本地铜料。多数比值集中在较窄的区间，而具有这一特征的铜矿在中国很多地方都有，作者认为它对判断产地帮助有限。河西走廊其他遗址与西城驿只有一部分重叠。作者认为，重叠加上器类、合金和加工技术的相似，使至少一部分铜从西城驿矿区流到走廊其他地点成为可能。作者又写道，金属如果从西城驿流出，数量也很可能不大，因为铅同位素的差异表明还有其他来源可供利用。作者并写明，公元前2100至1500年，西城驿不是河西走廊各社区的唯一铜源。",
+          "supports": [
+            {
+              "quote": "these artefacts were produced using locally sourced copper",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "offering limited discriminatory power for metal provenancing",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "make it possible that at least some metal moved outward from the Xichengyi mining area",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "If metal did move from Xichengyi, it was probably in small amounts",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "other sources of metal were available and exploited",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "was not the sole source of copper for communities in the Hexi Corridor",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            }
+          ]
+        },
+        {
+          "text": "向西的Tianshanbeilu，铅同位素与西城驿差别明显。作者认为，现有铅同位素比较没有给出多少西城驿铜料出现在Tianshanbeilu范围内的证据。Tianshanbeilu四个阶段都以锡青铜为主，西城驿的加工则依靠纯铜、砷铜和砷青铜，向西的陶器和石器交流并没有伴随原料或铜器成品的移动。向东，位于Loess Plateau北部、距离河西走廊中部1000公里以上的Shimao，有三件铜器的同位素与西城驿矿石中较特殊的放射性成因铅相符。作者在结论中写，这可能说明河西走廊的铜在公元前二千纪早期进入了更广的流通；他们同时写明，这一特征只出现在西城驿数据的一部分里，表生过程也可能形成相似的比值。对照后来商代在Erligang和Anyang用含铅青铜的通行配方大量铸造礼器，作者认为公元前二千纪初的铜器生产规模小得多，也更本地、更不统一，远距离交换的材料数量不大。",
+          "supports": [
+            {
+              "quote": "providing little evidence for the presence of Xichengyi-sourced metal within the Tianshanbeilu cultural sphere",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "production was predominantly based on tin-bronze",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "Xichengyi metalworking relied on pure copper, arsenical copper and arsenical bronze",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "westward exchange in pottery and stone was not matched by the movement of raw metal or finished metal products",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "three copper objects from Shimao, situated on the northern Loess Plateau more than 1000km from the middle Hexi Corridor",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "may demonstrate that metal originating in the Hexi Corridor entered wider networks of circulation during the early second millennium BC",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "found in only a subset of the Xichengyi dataset",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "can arise through supergene processes",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "cast from a standard recipe of bronze alloyed with lead",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "much smaller scale, more localised and varied, with small amounts of material exchanged over long distances",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            }
+          ]
+        },
+        {
+          "text": "成品与矿石、金属珠的铅同位素范围重合，使西城驿铜器主要用本地矿料铸造这一判断可以对照具体比值来核对。作者写明，西城驿不是公元前2100至1500年河西各社区的唯一铜源，外流也很可能数量有限。Shimao的三件铜器落入较少见的放射性成因铅范围，使河西铜料是否向东到达Loess Plateau有了可核对的样品；作者用的是“可能”，并说明该特征只占数据的一部分，表生过程也可能产生相近比值。",
+          "supports": [
+            {
+              "quote": "produced using locally sourced copper",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "was not the sole source of copper for communities in the Hexi Corridor",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "If metal did move from Xichengyi, it was probably in small amounts",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "three copper objects from Shimao, situated on the northern Loess Plateau",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "may demonstrate that metal originating in the Hexi Corridor entered wider networks",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "found in only a subset of the Xichengyi dataset",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            },
+            {
+              "quote": "can arise through supergene processes",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/lead-isotope-analyses-reconstruct-metal-flows-out-of-xichengyi-an-early-centre-of-metal-production-in-china/EADB31649E06B26719DE3BD870688E84",
+              "source_hash": "ff7feda97f3cf265d9676d42e88a536c95021a9f8da768b7a60d8d77d071ea3e"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-11T12:25:56+08:00",
+        "record_digest": "59782f6c3dcd608e54383f76c3a629ab98a2e9bfdb1b93d1c315909bccd11bfd",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Cambridge Core全文和该页中文摘要复核。关键词未标为范围内，但文章讨论河西走廊西城驿的铜料来源，属中国考古，故收入。纯铜、砷铜等按英文合金名理解，不用红铜。外流保持“如果……也很可能不大”和“可能”。Tianshanbeilu只写“没有给出多少证据”，不写成已经排除。Shimao三件铜器保持“可能”，并保留表生过程可以形成相似比值。Loess Plateau、Shimao、Erligang、Anyang未译成汉字。时期放在新石器是因为本刊没有青铜时代早期一组，已在limits说明。"
+      }
+    },
+    {
+      "id": "c65b2e39cb05ab47",
+      "title": "江苏盱眙小云山西汉墓(96M1)清理简报",
+      "doi": "",
+      "authors": "程浩, 李宏玉, 金山",
+      "publication": "《文物》2026年第11期",
+      "published_date": "2026-12-09",
+      "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+      "headline": "漆几长铭未见传世文献",
+      "core": "1996年底，盱眙县博物馆在东阳村（今东阳社区）小云山抢救性发掘墓葬96M1。该墓是竖穴岩坑墓，墓口距地表约13米，破坏严重，长宽不明。葬具为一椁一棺，有北头箱和西边箱。大部分随葬器物已被盗走，残存者被扰动并有损坏。简报记录出土器物30余件（组），包括漆器、银器、铜器、铁器、玉器、琉璃器、角器和陶器。漆几只剩下面板，长86.8、宽17、厚约1.7厘米，上有朱书隶书铭文，推算原有697字。银印为阴刻篆书“陈临”。\n\n简报写明该墓没有出土纪年材料。铜盘与盱眙东阳西汉晚期庙塘4号墓出土的同类器近同，铜钟、铜灯与扬州邗江新莽时期宝女墩104号墓出土的同类器近同，鎏金铜熏炉与邗江姚庄西汉晚期101号墓出土的同类器形制、尺寸近同，铜刷与盱眙东阳西汉晚期114号墓出土的同类器相同。作者综合推断，下葬时代为西汉晚期至新莽时期。墓在小云山墓群。1990年发掘的M1出土“陈何贾”双面铜印，当时的发掘者推测墓主可能是西汉堂邑安侯陈婴的后代；1997年和2012年的工作分别把墓群推断为西汉家族墓地，以及西汉至新莽时期的陈氏家族墓地。本简报认为印文“陈临”应为墓主人，史书没有记载，很可能是西汉晚期至新莽时期堂邑侯陈氏家族的重要成员。漆几面板上近700字的隶书铭文，文辞有节奏，读法暗含机巧，这篇长铭不见于传世文献。铭文先读内区、再读外区，内区由四道纵线分成甲至戊五组；读法的模式背景，简报写明见同期李零《题小云山漆木几》。作者把这件漆几和铭文看作汉代物质文化的一次重要发现，认为它为探究汉代思想文化提供了新资料。",
+      "significance": "96M1没有纪年物，年代来自与盱眙、扬州一带西汉晚期至新莽铜器的比较，简报所用的词是“综合推断”。银印印文“陈临”，简报认为应为墓主人，史书未载，与堂邑侯陈氏家族的关系保持为“很可能”。2012年的简报已经把小云山墓群推断为西汉至新莽时期的陈氏家族墓地，这方私印使墓主可以落到“陈临”这个人名上。近700字、传世文献未见的隶书铭文，使汉代思想文字的讨论多出一件出土长铭；简报把读序的模式背景指到同期李零的文章，没有在本简报里给铭文的思想内容下结论。",
+      "period": "战国秦汉",
+      "kind": "发掘简报",
+      "material_type": "发掘简报（期刊官网页面，表格与注释从略）",
+      "source_status": "已核对全文",
+      "limits": "核读文物出版社有限公司网页刊出的《文物》2026年第11期简报页面图片。网页写明“本文表格、注释从略”。漆几红外照片与铭文摹本已见，未逐字复核摹本上的单字；器物尺寸除漆几面板外未写入正文。同期李零《题小云山漆木几》只按本简报的指引提及，未另读该文。作者栏按简报所署执笔人。",
+      "evidence": [
+        "出版社网页创建时间为2026年12月9日09:00，该日处于窗口起止两个周五之间。文章原载《文物》2026年第11期。",
+        "正文所据为该网页公布的简报页面；网页注明表格与注释从略。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-11",
+        "generated_at": "2026-12-11T12:23:45+08:00"
+      },
+      "claims": [
+        {
+          "text": "漆几长铭未见传世文献",
+          "supports": [
+            {
+              "quote": "推算铭文原共697字,其中边栏铭文92字、中心605字",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "漆几几面上近700字的隶书铭文",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            }
+          ]
+        },
+        {
+          "text": "1996年底，盱眙县博物馆在东阳村（今东阳社区）小云山抢救性发掘墓葬96M1。该墓是竖穴岩坑墓，墓口距地表约13米，破坏严重，长宽不明。葬具为一椁一棺，有北头箱和西边箱。大部分随葬器物已被盗走，残存者被扰动并有损坏。简报记录出土器物30余件（组），包括漆器、银器、铜器、铁器、玉器、琉璃器、角器和陶器。漆几只剩下面板，长86.8、宽17、厚约1.7厘米，上有朱书隶书铭文，推算原有697字。银印为阴刻篆书“陈临”。",
+          "supports": [
+            {
+              "quote": "1996年底,盱眙县博物馆工作人员在本县东阳村(今东阳社区)小云山抢救性发掘1座墓葬,编号96M1",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "该墓为竖穴岩坑墓,墓口距地表约13米,由于破坏严重,长、宽等尺寸不明",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "葬具有一椁一棺,有北头箱和西边箱",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "大部分随葬器物已被盗走,残存的随葬器物被扰动,且有不同程度的损坏",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "该墓共出土器物30余件(组),包括漆器、银器、铜器、铁器、玉器、琉璃器、角器、陶器等",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "漆几面板长86.8、宽17、厚约1.7厘米",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "推算铭文原共697字,其中边栏铭文92字、中心605字",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "正面有朱书铭文,字体为隶书",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "印文为阴刻篆书“陈临”二字",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            }
+          ]
+        },
+        {
+          "text": "简报写明该墓没有出土纪年材料。铜盘与盱眙东阳西汉晚期庙塘4号墓出土的同类器近同，铜钟、铜灯与扬州邗江新莽时期宝女墩104号墓出土的同类器近同，鎏金铜熏炉与邗江姚庄西汉晚期101号墓出土的同类器形制、尺寸近同，铜刷与盱眙东阳西汉晚期114号墓出土的同类器相同。作者综合推断，下葬时代为西汉晚期至新莽时期。墓在小云山墓群。1990年发掘的M1出土“陈何贾”双面铜印，当时的发掘者推测墓主可能是西汉堂邑安侯陈婴的后代；1997年和2012年的工作分别把墓群推断为西汉家族墓地，以及西汉至新莽时期的陈氏家族墓地。本简报认为印文“陈临”应为墓主人，史书没有记载，很可能是西汉晚期至新莽时期堂邑侯陈氏家族的重要成员。漆几面板上近700字的隶书铭文，文辞有节奏，读法暗含机巧，这篇长铭不见于传世文献。铭文先读内区、再读外区，内区由四道纵线分成甲至戊五组；读法的模式背景，简报写明见同期李零《题小云山漆木几》。作者把这件漆几和铭文看作汉代物质文化的一次重要发现，认为它为探究汉代思想文化提供了新资料。",
+          "supports": [
+            {
+              "quote": "该墓未出土纪年材料,但铜盘形制与盱眙东阳西汉晚期的庙塘4号墓出土同类器近同",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "铜盘形制与盱眙东阳西汉晚期的庙塘4号墓出土同类器近同,铜钟、铜灯与扬州邗江新莽时期的宝女墩104号墓出土同类器近同,鎏金铜熏炉与邗江姚庄西汉晚期的101号墓出土同类器形制、尺寸近同,铜刷与盱眙东阳西汉晚期的114号墓出土同类器相同",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "综合推断,该墓的下葬时代为西汉晚期至新莽时期",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "编号M1,出土“陈何贾”双面铜印",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "发掘者推测,墓主陈何贾可能是西汉堂邑安侯陈婴的后代",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "推断小云山墓群应为西汉家族墓地",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "简报推断小云山墓群应该为西汉至新莽时期的陈氏家族墓地",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "印文“陈临”,应为墓主人,史书未载,很可能是西汉晚期至新莽时期堂邑侯陈氏家族的重要成员",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "漆几几面上近700字的隶书铭文,不仅文辞富于节奏韵律、朗朗上口,其阅读方式也暗含机巧",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "这一长篇铭文未见传世文献记载",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "铭文首先分为内外两区,先读内区,再读外区",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "四道纵线将文字分为五个板块,自右向左分别编为甲、乙、丙、丁、戊五组",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "详见本期李零《题小云山漆木几》一文",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "该漆几及其铭文是汉代物质文化资料的一次重要发现,为探究汉代思想文化提供了新资料",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            }
+          ]
+        },
+        {
+          "text": "96M1没有纪年物，年代来自与盱眙、扬州一带西汉晚期至新莽铜器的比较，简报所用的词是“综合推断”。银印印文“陈临”，简报认为应为墓主人，史书未载，与堂邑侯陈氏家族的关系保持为“很可能”。2012年的简报已经把小云山墓群推断为西汉至新莽时期的陈氏家族墓地，这方私印使墓主可以落到“陈临”这个人名上。近700字、传世文献未见的隶书铭文，使汉代思想文字的讨论多出一件出土长铭；简报把读序的模式背景指到同期李零的文章，没有在本简报里给铭文的思想内容下结论。",
+          "supports": [
+            {
+              "quote": "综合推断,该墓的下葬时代为西汉晚期至新莽时期",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "印文“陈临”,应为墓主人,史书未载,很可能是西汉晚期至新莽时期堂邑侯陈氏家族的重要成员",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "编号M1,出土“陈何贾”双面铜印",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "简报推断小云山墓群应该为西汉至新莽时期的陈氏家族墓地",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "这一长篇铭文未见传世文献记载",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            },
+            {
+              "quote": "详见本期李零《题小云山漆木几》一文",
+              "url": "https://www.zgwwcbcm.com/newsinfo/11423620.html",
+              "source_hash": "773c38d15614686d6ffba5d7ec0a85c1292b372664fa82ae4f759c8b13e6caab"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-11T12:25:56+08:00",
+        "record_digest": "8eb49c32e060c0a56d7a5188c26e0182d813c5cd4f30779f31be17088520fc2f",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照出版社网页的简报页面图片复核。网页注明表格、注释从略，摹本未逐字核对。下葬时代保持“综合推断”，陈临与堂邑侯家族保持“应为”“很可能”。铜器比较按“近同”“同类器相同”写，不提高为相同器物。铭文只写近700字、未见传世文献和读序分区，不转写思想内容。李零同期刊文只按简报指引提及。"
+      }
+    }
+  ]
+}
