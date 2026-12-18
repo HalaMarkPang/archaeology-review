@@ -1,0 +1,467 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "issue_no": "考古-周刊 · 2026-12-18",
+  "period": "2026-12-11 — 2026-12-18",
+  "source_window": {
+    "start": "2026-12-11",
+    "end": "2026-12-18",
+    "start_at": "2026-12-11T12:00:00+08:00",
+    "end_at": "2026-12-18T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "start_exclusive": true,
+    "end_inclusive": true
+  },
+  "intro": "本期编选在固定周度窗口内公布的考古材料与研究。",
+  "is_sample": false,
+  "records": [
+    {
+      "id": "42e56299938060ed",
+      "title": "Testing Typological Premises through a Machine-Learning-Assisted Framework: Evidence from Liangzhu",
+      "doi": "10.1007/s10816-026-09847-4",
+      "authors": "Yunhao Tian",
+      "published_date": "2026-12-16",
+      "url": "https://doi.org/10.1007/s10816-026-09847-4",
+      "publication": "Journal of Archaeological Method and Theory，2026-12-16",
+      "headline": "琮跨多个聚类并与他类重叠",
+      "core": "类型学类别经常被当作考古解释的分析单位，其背后的实证前提却往往未经充分考察。Yunhao Tian提出“结构识别—事后评估”这一诊断框架，用来检查与某一研究问题相关的两项预期：内部连贯，指同一类别的成员在所考察维度上是否有一致格局；外部可区分，指这一格局能否与其他类别分开。框架先用无监督算法在属性空间中识别聚类，再评估聚类与类型标签、情境格局的关系。Liangzhu的琮被用作说明性案例，原因是琮在仪式、宗教和社会组织的考古解释中地位突出。研究取已发表记录中的858件器物，对高度、最大外径和最大内径这三项推断程度较低的几何变量使用HDBSCAN识别尺寸结构，再对类型与情境的关联作事后统计。结果显示，琮跨越多个尺寸聚类，并与被归入其他类型的器物相重叠。作者认为，这一分化促使重新考虑把琮当作Liangzhu丧葬实践解释中的分析单位。作者同时写明，该结果并不否定琮的文化意义，也不以算法分类取代考古解释；它表明这一框架可以用来实证地评估现有类型标签是否适用于分析。把尺寸结构的识别与考古解释分开之后，框架提供一种可重复的途径，用以检查类型标签在特定研究目的下应予保留、予以区分，还是重新考虑。",
+      "significance": "作者用两项可检验的预期来检查类型标签能否充当分析单位：类别成员在所测维度上是否连贯，以及该格局能否与其他类别区分。尺寸结构先被单独识别，再与类型标签和情境格局对照；作者把这一识别与考古解释分开，并不以算法分类取代解释。在已发表记录的858件器物上，就高度、最大外径和最大内径而言，琮跨越多个聚类，并与其他类型重叠。作者据此促请重新考虑在Liangzhu丧葬实践的解释中把琮当作一个分析单位，同时写明这并不否定琮的文化意义。因此，分类时要不要把某个类型标签当作一个单位，作者给出的处理是：先就该研究问题所考察的维度做上述检验，再决定这个标签是保留、区分，还是重新考虑。",
+      "period": "考古学理论",
+      "kind": "研究论文",
+      "material_type": "期刊论文公开摘要",
+      "field": "考古学理论",
+      "source_status": "已核对公开摘要",
+      "limits": "仅核对Crossref收录的公开摘要，未见Springer全文。摘要把遗址写作Liangzhu，未给中文地名，正文不予译写。cong在正文中写作琮，摘要未另给汉字器名。摘要未写年代。文章以类型标签能否充当分析单位为对象，Liangzhu的琮是说明性案例，故归入考古学理论。",
+      "evidence": [
+        "发表日期为2026-12-16，该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：公开摘要。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-18",
+        "generated_at": "2026-12-18T12:17:59+08:00"
+      },
+      "claims": [
+        {
+          "text": "琮跨多个聚类并与他类重叠",
+          "supports": [
+            {
+              "quote": "cong span multiple dimensional clusters and overlap with artifacts assigned to other typological categories",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            }
+          ]
+        },
+        {
+          "text": "类型学类别经常被当作考古解释的分析单位，其背后的实证前提却往往未经充分考察。Yunhao Tian提出“结构识别—事后评估”这一诊断框架，用来检查与某一研究问题相关的两项预期：内部连贯，指同一类别的成员在所考察维度上是否有一致格局；外部可区分，指这一格局能否与其他类别分开。框架先用无监督算法在属性空间中识别聚类，再评估聚类与类型标签、情境格局的关系。Liangzhu的琮被用作说明性案例，原因是琮在仪式、宗教和社会组织的考古解释中地位突出。研究取已发表记录中的858件器物，对高度、最大外径和最大内径这三项推断程度较低的几何变量使用HDBSCAN识别尺寸结构，再对类型与情境的关联作事后统计。结果显示，琮跨越多个尺寸聚类，并与被归入其他类型的器物相重叠。作者认为，这一分化促使重新考虑把琮当作Liangzhu丧葬实践解释中的分析单位。作者同时写明，该结果并不否定琮的文化意义，也不以算法分类取代考古解释；它表明这一框架可以用来实证地评估现有类型标签是否适用于分析。把尺寸结构的识别与考古解释分开之后，框架提供一种可重复的途径，用以检查类型标签在特定研究目的下应予保留、予以区分，还是重新考虑。",
+          "supports": [
+            {
+              "quote": "Typological categories are frequently employed as analytical units for archaeological interpretation",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "the empirical premises underlying this use are often insufficiently examined",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "Internal coherence concerns whether members of a category exhibit a consistent pattern",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "external distinguishability concerns whether that pattern can be distinguished from those of other categories",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "Liangzhu cong provide an illustrative case",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "Using published records for 858 artifacts",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "three low-inference geometric variables (height, maximum outer diameter, and maximum inner diameter)",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "cong span multiple dimensional clusters and overlap with artifacts assigned to other typological categories",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "reconsider the role of cong as an analytical unit in interpretations of Liangzhu mortuary practice",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "does not invalidate the cultural significance of cong or replace archaeological interpretation with algorithmic classification",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "when typological labels can be retained, differentiated, or reconsidered for specific research purposes",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            }
+          ]
+        },
+        {
+          "text": "作者用两项可检验的预期来检查类型标签能否充当分析单位：类别成员在所测维度上是否连贯，以及该格局能否与其他类别区分。尺寸结构先被单独识别，再与类型标签和情境格局对照；作者把这一识别与考古解释分开，并不以算法分类取代解释。在已发表记录的858件器物上，就高度、最大外径和最大内径而言，琮跨越多个聚类，并与其他类型重叠。作者据此促请重新考虑在Liangzhu丧葬实践的解释中把琮当作一个分析单位，同时写明这并不否定琮的文化意义。因此，分类时要不要把某个类型标签当作一个单位，作者给出的处理是：先就该研究问题所考察的维度做上述检验，再决定这个标签是保留、区分，还是重新考虑。",
+          "supports": [
+            {
+              "quote": "Internal coherence concerns whether members of a category exhibit a consistent pattern",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "external distinguishability concerns whether that pattern can be distinguished from those of other categories",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "By separating dimensional structure identification from archaeological interpretation",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "does not invalidate the cultural significance of cong or replace archaeological interpretation with algorithmic classification",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "Using published records for 858 artifacts",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "cong span multiple dimensional clusters and overlap with artifacts assigned to other typological categories",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "reconsider the role of cong as an analytical unit in interpretations of Liangzhu mortuary practice",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            },
+            {
+              "quote": "when typological labels can be retained, differentiated, or reconsidered for specific research purposes",
+              "url": "https://doi.org/10.1007/s10816-026-09847-4",
+              "source_hash": "c9b83275f8df86820eaf842d55beadc99da6e86564e3ce06804a5ee4d2302a39"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-18T12:19:32+08:00",
+        "record_digest": "e9b6cabceebfc10de190348da4d0c2f14ebbae5c1dff53c4a8f8e2d6abf13913",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Crossref公开摘要复核。曾把insufficiently examined写成“缺少充分检验”，改为“未经充分考察”，避免说成没有作过检验。意义段把“落实为两项预期”改为“用两项预期来检查”。琮跨越多个聚类并与其他类型重叠，按摘要写“促使重新考虑”，不写成类型已被取消，也不写成否定了琮的文化意义。未见Springer全文。"
+      }
+    },
+    {
+      "id": "c195405b528a457f",
+      "title": "Artifact Assemblage Similarity Networks and Settlement Organization at the Weijiawopu Hongshan Culture Site",
+      "doi": "10.1111/arcm.70268",
+      "authors": "Jiawei Li, Lingwei Yan, Jiashuo Tian, Manda Bai",
+      "published_date": "2026-12-17",
+      "url": "https://doi.org/10.1111/arcm.70268",
+      "publication": "Archaeometry，2026-12-17",
+      "headline": "组合关联不是等级的直接证据",
+      "core": "Jiawei Li、Lingwei Yan、Jiashuo Tian和Manda Bai考察Weijiawopu的家户器物组合差异。这是Inner Mongolia的一处Hongshan聚落。描述样本含58座已记录房屋，其中57座进入依31种反复出现的器物类型建立的网络。相似网络呈现的聚类高于保持各节点度的随机基线，而社群归属随k值以及Louvain的种子变化。房屋形状和地面面积，与组合相似度或网络位置只有有限的对应。组合相似度随地理距离只有弱的下降，主要来自是否共享某些器物类型；在主要加权下，6种器物的原始空间p值小于0.05。作者认为，这些结果辨认出有结构的家户实践，同时把器物组合上的关联与社会等级或互动的直接证据分开。",
+      "significance": "57座房屋依据31种反复出现的器物类型形成的相似网络，其聚类高于保持各节点度的随机基线，作者据此辨认出有结构的家户实践。组合相似度随距离只有弱下降，而且主要看类型是否共享；房屋形状和地面面积与组合相似度或网络位置只有有限对应。社群归属又随k值和Louvain种子而变化。作者把器物组合上的关联与社会等级或互动的直接证据分开，因此高于随机基线的聚类不能直接读成等级或互动已经成立。",
+      "period": "新石器",
+      "kind": "研究论文",
+      "material_type": "期刊论文公开摘要",
+      "source_status": "已核对公开摘要",
+      "limits": "仅核对Crossref收录的公开摘要，未见Wiley全文。关键词未将这条判入范围。摘要写的是Inner Mongolia一处Hongshan聚落Weijiawopu的家户器物组合，未出现“中国”“新石器”或“Neolithic”。Hongshan文化在本刊归入新石器；摘要未给绝对年代，正文不补写。地名与文化名保留原文拼写。",
+      "evidence": [
+        "发表日期为2026-12-17，该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：公开摘要。",
+        "采集关键词未判入范围；收入依据是摘要所写的Hongshan聚落研究。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-18",
+        "generated_at": "2026-12-18T12:17:59+08:00"
+      },
+      "claims": [
+        {
+          "text": "组合关联不是等级的直接证据",
+          "supports": [
+            {
+              "quote": "separating assemblage associations from direct evidence of social rank or interaction",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            }
+          ]
+        },
+        {
+          "text": "Jiawei Li、Lingwei Yan、Jiashuo Tian和Manda Bai考察Weijiawopu的家户器物组合差异。这是Inner Mongolia的一处Hongshan聚落。描述样本含58座已记录房屋，其中57座进入依31种反复出现的器物类型建立的网络。相似网络呈现的聚类高于保持各节点度的随机基线，而社群归属随k值以及Louvain的种子变化。房屋形状和地面面积，与组合相似度或网络位置只有有限的对应。组合相似度随地理距离只有弱的下降，主要来自是否共享某些器物类型；在主要加权下，6种器物的原始空间p值小于0.05。作者认为，这些结果辨认出有结构的家户实践，同时把器物组合上的关联与社会等级或互动的直接证据分开。",
+          "supports": [
+            {
+              "quote": "household assemblage variation at Weijiawopu, a Hongshan settlement in Inner Mongolia",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "58 documented houses, of which 57 support a network based on 31 recurrent artifact types",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "clustering above degree‐preserving random baselines",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "community membership varies across k values and Louvain seeds",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "House shape and floor area show limited correspondence with assemblage similarity or network position",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "declines weakly with geographic distance, primarily through the presence or absence of shared types",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "six artifact types show raw spatial p < 0.05 under the primary weighting",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "identify structured household practices while separating assemblage associations from direct evidence of social rank or interaction",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            }
+          ]
+        },
+        {
+          "text": "57座房屋依据31种反复出现的器物类型形成的相似网络，其聚类高于保持各节点度的随机基线，作者据此辨认出有结构的家户实践。组合相似度随距离只有弱下降，而且主要看类型是否共享；房屋形状和地面面积与组合相似度或网络位置只有有限对应。社群归属又随k值和Louvain种子而变化。作者把器物组合上的关联与社会等级或互动的直接证据分开，因此高于随机基线的聚类不能直接读成等级或互动已经成立。",
+          "supports": [
+            {
+              "quote": "58 documented houses, of which 57 support a network based on 31 recurrent artifact types",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "clustering above degree‐preserving random baselines",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "identify structured household practices",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "declines weakly with geographic distance, primarily through the presence or absence of shared types",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "limited correspondence with assemblage similarity or network position",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "community membership varies across k values and Louvain seeds",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            },
+            {
+              "quote": "separating assemblage associations from direct evidence of social rank or interaction",
+              "url": "https://doi.org/10.1111/arcm.70268",
+              "source_hash": "b54d2286f55ef2f35281c04faba1f80e552d5d353e4433d33f392ee785d35ad8"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-18T12:19:32+08:00",
+        "record_digest": "2f67d946fed3e8f9d1baf33272afac93e2a369846afb41651b0b107728415c9d",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Crossref公开摘要复核。57座房屋是进入网络的样本，不写成“可据以建立”。主要加权不增写“方案”。意义段删去“可以讨论哪些共有类型”这一摘要没有展开的问题，只保留作者已经作出的区分：聚类被用来辨认有结构的家户实践，同一次聚类不是社会等级或互动的直接证据。有限对应、弱下降、原始p值和社群归属随参数变化均未升格。关键词未判入范围；摘要讨论的是Inner Mongolia的Hongshan聚落，时期归类写在limits，正文不补年代。未见Wiley全文。"
+      }
+    },
+    {
+      "id": "8bfb452ebf7840d3",
+      "title": "Coating Materials and Lacquering Sequence of Western Han Ear Cups from Guankou Tomb No. 1",
+      "doi": "10.3390/coatings16121484",
+      "authors": "Wei Huang, Laiyuan Gu, Lin Ye, Yunxia Chen, Jingren Dong, Yuping Liu",
+      "published_date": "2026-12-14",
+      "url": "https://doi.org/10.3390/coatings16121484",
+      "publication": "Coatings，2026-12-14",
+      "headline": "耳杯漆层倾向漆树类漆",
+      "core": "Wei Huang、Laiyuan Gu、Lin Ye、Yunxia Chen、Jingren Dong和Yuping Liu对Guankou 1号墓的4件西汉耳杯作了横切面显微观察、显微拉曼光谱、显微红外光谱，以及热裂解气相色谱质谱（Py-GC/MS）。取样剖面保留内层漆膜，平均厚度26–40微米，外层漆膜平均厚度18–34微米。样品2至4中红色颗粒的拉曼光谱，支持存在结晶态α-HgS。显微红外识别出相互重叠的官能团谱带。以四甲基氢氧化铵（TMAH）衍生后热裂解，反复出现的己烯基与己基二甲氧基苯候选物，实测保留指数与谱库相差至多8.1个指数单位；反复出现的C15侧链及C8酸-儿茶酚相关候选物，差距大得多。不加衍生试剂得到的烃类和烷基苯谱，与甲基化后的儿茶酚相关产物合看，倾向于把漆树类漆（Urushi-type）视为所测粘结物的主体。这类漆通常与Toxicodendron vernicifluum相关联，但植物种尚未确认。被暂定指认的脂肪酸甲酯、二元酸二甲酯和甘油相关产物，支持存在氧化脂质，其来源并不确定。",
+      "significance": "内层与外层漆膜的平均厚度，以及样品2至4红色颗粒中拉曼光谱所支持的结晶态α-HgS，使这4件耳杯的涂层结构和红色颗粒的物相可以按剖面和光谱核对。烃类、烷基苯与甲基化后的儿茶酚相关产物合在一起，倾向于把所测粘结物的主体看作漆树类漆，植物种则尚未确认。脂肪酸甲酯、二元酸二甲酯和甘油相关产物属于暂定指认，所支持的氧化脂质来源并不确定。这些测量使Guankou 1号墓这4件耳杯的涂层可以按层厚、红色物相和粘结物的倾向判断来讨论，范围限于所测剖面。",
+      "period": "战国秦汉",
+      "kind": "研究论文",
+      "material_type": "期刊论文公开摘要",
+      "field": "科技考古",
+      "source_status": "已核对公开摘要",
+      "limits": "仅核对Crossref收录的公开摘要，并对照MDPI文章页的公开摘要，两者一致。未见全文，不补写墓葬形制、同出器物或漆层施工次序。摘要将墓葬写作Guankou Tomb No. 1，正文不另译地名。",
+      "evidence": [
+        "发表日期为2026-12-14，该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：公开摘要。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-18",
+        "generated_at": "2026-12-18T12:17:59+08:00"
+      },
+      "claims": [
+        {
+          "text": "耳杯漆层倾向漆树类漆",
+          "supports": [
+            {
+              "quote": "favour Urushi-type lacquer as the main sampled binder",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            }
+          ]
+        },
+        {
+          "text": "Wei Huang、Laiyuan Gu、Lin Ye、Yunxia Chen、Jingren Dong和Yuping Liu对Guankou 1号墓的4件西汉耳杯作了横切面显微观察、显微拉曼光谱、显微红外光谱，以及热裂解气相色谱质谱（Py-GC/MS）。取样剖面保留内层漆膜，平均厚度26–40微米，外层漆膜平均厚度18–34微米。样品2至4中红色颗粒的拉曼光谱，支持存在结晶态α-HgS。显微红外识别出相互重叠的官能团谱带。以四甲基氢氧化铵（TMAH）衍生后热裂解，反复出现的己烯基与己基二甲氧基苯候选物，实测保留指数与谱库相差至多8.1个指数单位；反复出现的C15侧链及C8酸-儿茶酚相关候选物，差距大得多。不加衍生试剂得到的烃类和烷基苯谱，与甲基化后的儿茶酚相关产物合看，倾向于把漆树类漆（Urushi-type）视为所测粘结物的主体。这类漆通常与Toxicodendron vernicifluum相关联，但植物种尚未确认。被暂定指认的脂肪酸甲酯、二元酸二甲酯和甘油相关产物，支持存在氧化脂质，其来源并不确定。",
+          "supports": [
+            {
+              "quote": "Four Western Han ear cups from Guankou Tomb No. 1",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "cross-sectional microscopy, micro-Raman spectroscopy, micro-FTIR spectroscopy and pyrolysis–gas chromatography/mass spectrometry (Py-GC/MS)",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "inner lacquer layer with mean thicknesses of 26–40 μm",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "outer lacquer layer with mean thicknesses of 18–34 μm",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "Raman spectra support the presence of crystalline α-HgS in red grains from samples 2–4",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "Micro-FTIR identified overlapping functional-group bands",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "differed by at most 8.1 index units",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "showed much larger discrepancies",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "favour Urushi-type lacquer as the main sampled binder",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "the botanical species remains unconfirmed",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "Tentatively assigned fatty-acid methyl esters, dicarboxylic acid dimethyl esters and glycerol-related products",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "an oxidized lipid contribution of uncertain origin",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            }
+          ]
+        },
+        {
+          "text": "内层与外层漆膜的平均厚度，以及样品2至4红色颗粒中拉曼光谱所支持的结晶态α-HgS，使这4件耳杯的涂层结构和红色颗粒的物相可以按剖面和光谱核对。烃类、烷基苯与甲基化后的儿茶酚相关产物合在一起，倾向于把所测粘结物的主体看作漆树类漆，植物种则尚未确认。脂肪酸甲酯、二元酸二甲酯和甘油相关产物属于暂定指认，所支持的氧化脂质来源并不确定。这些测量使Guankou 1号墓这4件耳杯的涂层可以按层厚、红色物相和粘结物的倾向判断来讨论，范围限于所测剖面。",
+          "supports": [
+            {
+              "quote": "inner lacquer layer with mean thicknesses of 26–40 μm",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "outer lacquer layer with mean thicknesses of 18–34 μm",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "Raman spectra support the presence of crystalline α-HgS in red grains from samples 2–4",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "favour Urushi-type lacquer as the main sampled binder",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "the botanical species remains unconfirmed",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "Tentatively assigned fatty-acid methyl esters, dicarboxylic acid dimethyl esters and glycerol-related products",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            },
+            {
+              "quote": "an oxidized lipid contribution of uncertain origin",
+              "url": "https://doi.org/10.3390/coatings16121484",
+              "source_hash": "1ace44faddb60a9728e29af6a23e90b7dff5b7f48268f4c47f1feda2cb27b62c"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-18T12:19:32+08:00",
+        "record_digest": "337644ac9d314fbad89613b8b6aaf350b7132e2ce6f75816ebfcd84f66c0f333",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Crossref公开摘要，并与MDPI文章页公开摘要核对，两者一致。favour保留为“倾向”，植物种写“尚未确认”，脂质产物写“暂定”且来源不确定。结晶α-HgS只限于样品2至4的红色颗粒。C15与C8候选物保留“差距大得多”，不写成已经确认的成分。未见全文，不补墓葬形制和施工次序。"
+      }
+    }
+  ]
+}

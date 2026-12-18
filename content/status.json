@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "state": "published",
   "mode": "reviewed_drafts",
   "source_window": {
-    "start": "2026-12-04",
-    "end": "2026-12-11",
-    "start_at": "2026-12-04T12:00:00+08:00",
-    "end_at": "2026-12-11T12:00:00+08:00",
+    "start": "2026-12-11",
+    "end": "2026-12-18",
+    "start_at": "2026-12-11T12:00:00+08:00",
+    "end_at": "2026-12-18T12:00:00+08:00",
     "timezone": "Asia/Shanghai",
     "start_exclusive": true,
     "end_inclusive": true
   },
-  "candidates": 3972,
+  "candidates": 4086,
   "qualified_recommendations": 3,
   "published": 3,
   "warnings": [
@@ -67,7 +67,6 @@
     "Crossref comparative archaeology China: partial (page_budget)",
     "Crossref Chinese archaeology: partial (page_budget)",
     "Crossref China archaeological excavation: partial (page_budget)",
-    "Crossref World Archaeology: partial (page_budget)",
     "OPENALEX_API_KEY未配置，未检索OpenAlex",
     "文物出版社工作动态：覆盖尚未核完（no_verified_next_link）",
     "《考古》：覆盖尚未核完（no_verified_next_link）",
@@ -226,7 +225,7 @@
       "source": "Crossref",
       "query": "考古学报",
       "pages": 1,
-      "retrieved": 23,
+      "retrieved": 34,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -234,7 +233,7 @@
       "source": "Crossref",
       "query": "考古与文物",
       "pages": 1,
-      "retrieved": 21,
+      "retrieved": 37,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -250,7 +249,7 @@
       "source": "Crossref",
       "query": "文物",
       "pages": 1,
-      "retrieved": 6,
+      "retrieved": 18,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -265,8 +264,8 @@
     {
       "source": "Crossref",
       "query": "Early China",
-      "pages": 2,
-      "retrieved": 108,
+      "pages": 1,
+      "retrieved": 87,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -274,7 +273,7 @@
       "source": "Crossref",
       "query": "Antiquity",
       "pages": 1,
-      "retrieved": 12,
+      "retrieved": 74,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -298,7 +297,7 @@
       "source": "Crossref",
       "query": "Journal of Field Archaeology",
       "pages": 1,
-      "retrieved": 57,
+      "retrieved": 66,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -306,15 +305,15 @@
       "source": "Crossref",
       "query": "南方文物",
       "pages": 1,
-      "retrieved": 6,
+      "retrieved": 18,
       "status": "complete",
       "reason": "response_exhausted"
     },
     {
       "source": "Crossref",
       "query": "Journal of Archaeological Method and Theory",
-      "pages": 3,
-      "retrieved": 243,
+      "pages": 4,
+      "retrieved": 378,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -322,7 +321,7 @@
       "source": "Crossref",
       "query": "东南文化",
       "pages": 1,
-      "retrieved": 6,
+      "retrieved": 18,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -338,7 +337,7 @@
       "source": "Crossref",
       "query": "中原文物",
       "pages": 1,
-      "retrieved": 14,
+      "retrieved": 25,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -346,15 +345,15 @@
       "source": "Crossref",
       "query": "World Archaeology",
       "pages": 5,
-      "retrieved": 500,
-      "status": "partial",
-      "reason": "page_budget"
+      "retrieved": 469,
+      "status": "complete",
+      "reason": "response_exhausted"
     },
     {
       "source": "Crossref",
       "query": "Cambridge Archaeological Journal",
       "pages": 1,
-      "retrieved": 38,
+      "retrieved": 57,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -370,7 +369,7 @@
       "source": "Crossref",
       "query": "敦煌研究",
       "pages": 1,
-      "retrieved": 4,
+      "retrieved": 12,
       "status": "complete",
       "reason": "response_exhausted"
     },
@@ -431,8 +430,8 @@
   ],
   "message": "已发布完成复核的新刊期。",
   "latest_issue": {
-    "id": "2026-12-11",
+    "id": "2026-12-18",
     "records": 3,
-    "window": "2026-12-04 — 2026-12-11"
+    "window": "2026-12-11 — 2026-12-18"
   }
 }
