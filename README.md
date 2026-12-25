@@ -1,8 +1,14 @@
 # 考古-周刊
 
-考古-周刊是按周编选考古材料与研究的静态网站。每期收录新近公布的考古材料、研究论文与理论讨论，说明其主要发现、研究背景与学术意义，并逐条注明所据材料与核验范围。
+考古-周刊按周编选新近公布的考古材料、研究论文与理论讨论，介绍主要发现、研究背景与学术意义，逐篇注明原始出处与核验范围。
 
-网站：[本期阅读](https://halamarkpang.github.io/archaeology-review/) · [往期与检索](https://halamarkpang.github.io/archaeology-review/archive/index.html)
+[本期阅读](https://halamarkpang.github.io/archaeology-review/) · [往期书架](https://halamarkpang.github.io/archaeology-review/archive/index.html) · [全部目录](https://halamarkpang.github.io/archaeology-review/archive/index.html?view=index) · [跨期检索](https://halamarkpang.github.io/archaeology-review/archive/index.html#site-search)
+
+## 阅读方式
+
+- **按刊期读**　书脊标出刊期和当期代表选题。点书脊展开封面与篇目，点封面从第一篇读起，点篇名直接进入该文。手机上可左右滑动书架。
+- **按题目找**　「目录」按刊期列出全部篇目。也可用遗址名、器物名、作者或研究主题跨期检索。从文章点「返回往期」，可回到先前的刊期或检索结果。
+- **在刊内阅读**　点页首日期切换刊期。电脑端目录在左侧，手机端点页首目录图标展开。按时代筛选或检索本期后，上一篇、下一篇按筛选结果翻阅。点击正文配图可查看原图。
 
 ## 解决的问题
 
@@ -52,12 +58,6 @@
 5. **采集不调用模型**：采集脚本不调用模型服务；撰写所用工具由维护者选定。
 6. **定时须双向同步**：`config/discovery.json` 中的 `schedule` 仅用于计算收录窗口，不创建定时任务。调整运行时刻时，须同时修改该设置与 Cursor 自动化的定时。
 7. **首期范围**：首期覆盖 2026 年 9 月 1 日至 10 月 14 日，收录 31 条，保留其独立范围，不受条数上限约束。
-
-## 阅读方式
-
-- **本期**：按目录逐篇阅读；可按时代筛选、检索正文，并在页首面板切换刊期。筛选后按结果顺序翻篇。
-- **往期**：以卡片收录历史刊期，支持跨期检索；从文章返回时保留检索条件与浏览位置。
-- **配图**：点击正文配图可查看原图。
 
 ## 输出约定
 
@@ -121,7 +121,11 @@ python3 scripts/build.py
 
 ### 封面与配图
 
-新增刊期封面时，在 `config/covers.json` 填写图片、图注与原始出处。添加封面或正文配图后，先生成网页用小图，再构建检查：
+新增刊期时，在 [封面设置](config/covers.json) 中按刊期日期登记代表选题（`topic`），建议八字以内。书脊、封面与刊期选择器共用这一短题，目录保留各篇标题。书脊颜色（`tone`）可自行指定，留空时按刊期自动选取。
+
+封面优先使用当期论文、发掘报告或发布单位提供的照片。图注下方用小字标明图源，读者可在本期目录底部查看原始出处。暂缺合适照片时，可用装饰图案（`motif`）作封面。照片来源、署名与使用许可见 [页面图片与图标](docs/assets.md)。
+
+添加照片后，运行以下命令生成网页用小图并检查构建。
 
 ```bash
 python3 -m pip install Pillow
@@ -129,7 +133,7 @@ python3 scripts/optimize_images.py
 python3 scripts/build.py
 ```
 
-原图、生成的小图与 `config/image-assets.json` 一并提交。网页按屏幕宽度加载小图，点击正文配图仍可查看原图；线上构建无需安装 Pillow。图片来源、许可与维护要求见 [页面图片与图标](docs/assets.md)。
+将原图、生成的小图与 `config/image-assets.json` 一并提交。网页按屏幕宽度加载小图，线上构建无需安装 Pillow。
 
 ### 检索设置
 
@@ -156,7 +160,7 @@ archaeology-review/
 │   ├── discovery.json        # 检索来源、运行时刻与条数上限
 │   ├── sources.json          # 历史配置位置，运行配置以 discovery.json 为准
 │   ├── research-policy.md    # 编选规范
-│   ├── covers.json           # 往期卡片的封面、图注与出处
+│   ├── covers.json           # 书脊选题、封面、图注与出处
 │   └── image-assets.json     # 网页用图及尺寸对应表（自动生成）
 ├── content/
 │   ├── issues/               # 正式刊期及正文

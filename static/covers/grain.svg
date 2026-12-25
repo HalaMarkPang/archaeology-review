@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560">
+<defs>
+<path id="ring" vector-effect="non-scaling-stroke" d="M-14 -134C30 -153 77 -137 104 -114S152 -82 164 -32 146 17 137 50 104 97 54 122 12 137 -13 137 -132 127 -154 71 -154 -35 -129 -78 -58 -115 -14 -134Z"/>
+</defs>
+<g fill="none" stroke="#76391e" transform="translate(217 326) rotate(-17)">
+<use href="#ring" transform="rotate(-16.2) scale(0.030 0.029)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-15.3) scale(0.060 0.058)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-14.5) scale(0.090 0.087)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-13.7) scale(0.120 0.116)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(-12.9) scale(0.150 0.145)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-12.0) scale(0.180 0.174)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-11.2) scale(0.210 0.203)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-10.4) scale(0.240 0.232)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(-9.5) scale(0.270 0.261)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-8.7) scale(0.300 0.290)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-7.9) scale(0.330 0.319)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-7.0) scale(0.360 0.348)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(-6.2) scale(0.390 0.377)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-5.4) scale(0.420 0.406)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-4.6) scale(0.450 0.435)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-3.7) scale(0.480 0.464)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(-2.9) scale(0.510 0.493)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-2.1) scale(0.540 0.522)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-1.2) scale(0.570 0.551)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(-0.4) scale(0.600 0.580)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(0.4) scale(0.630 0.609)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(1.3) scale(0.660 0.638)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(2.1) scale(0.690 0.667)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(2.9) scale(0.720 0.696)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(3.8) scale(0.750 0.725)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(4.6) scale(0.780 0.754)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(5.4) scale(0.810 0.783)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(6.2) scale(0.840 0.812)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(7.1) scale(0.870 0.841)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(7.9) scale(0.900 0.870)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(8.7) scale(0.930 0.899)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(9.6) scale(0.960 0.928)" stroke-width="1.7"/>
+<use href="#ring" transform="rotate(10.4) scale(0.990 0.957)" stroke-width="0.85"/>
+<use href="#ring" transform="rotate(11.2) scale(1.020 0.986)" stroke-width="0.85"/>
+</g></svg>

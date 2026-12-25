@@ -6,7 +6,9 @@
     "credit": "《文物》",
     "source_url": "https://www.wenwu.com/newsinfo/11369093.html",
     "bronze": true,
-    "headlines": []
+    "headlines": [],
+    "topic": "周原西周墓",
+    "tone": "bronze"
   },
   "2026-10-23": {
     "src": "static/covers/shimao-huangchengtai.png",
@@ -17,7 +19,9 @@
     "headlines": [
       "反山东侧建筑复原",
       "石峁报告述评"
-    ]
+    ],
+    "topic": "石峁皇城台",
+    "tone": "slate"
   },
   "2026-10-14": {
     "src": "static/figures/m51-chamber.png",
@@ -28,7 +32,9 @@
     "headlines": [
       "长安樱花一路M51出土成组三彩"
     ],
-    "first": true
+    "first": true,
+    "topic": "长安唐三彩",
+    "tone": "clay"
   },
   "2026-11-06": {
     "src": "static/covers/2026-11-06.jpg",
@@ -39,7 +45,9 @@
     "headlines": [
       "大岭沟隋代长城",
       "丰台汉晋沉船"
-    ]
+    ],
+    "topic": "大岭沟长城",
+    "tone": "ochre"
   },
   "2026-11-13": {
     "src": "static/covers/2026-11-13.png",
@@ -50,7 +58,9 @@
     "headlines": [
       "周初葬俗与族属判别",
       "兴隆遗址渐进定居"
-    ]
+    ],
+    "topic": "南老君堂遗址",
+    "tone": "celadon"
   },
   "2026-11-20": {
     "src": "static/covers/2026-11-20.png",
@@ -62,6 +72,36 @@
     "headlines": [
       "老虎墩新出秦简",
       "直立人的雨林适应"
-    ]
+    ],
+    "topic": "老虎墩秦简",
+    "tone": "cinnabar"
+  },
+  "2026-12-25": {
+    "topic": "来利勒克渠系",
+    "tone": "sand",
+    "src": "static/covers/lailileke-fig3.png",
+    "alt": "来利勒克高起的土渠顶部，旧渠床呈线状凹陷，前景可见比例尺。",
+    "caption": "古渠遗迹",
+    "credit": "Y. Li，图3b",
+    "credit_note": "节选自《Antiquity》",
+    "source_url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6#f3",
+    "panel": "canal-bed",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "2026-12-18": {
+    "topic": "良渚玉琮与类型学",
+    "tone": "jade",
+    "motif": "cong"
+  },
+  "2026-12-11": {
+    "topic": "饱水木构的朽变",
+    "tone": "flax",
+    "motif": "grain"
+  },
+  "2026-12-04": {
+    "topic": "何为复杂社会",
+    "tone": "indigo",
+    "motif": "orbit"
   }
 }

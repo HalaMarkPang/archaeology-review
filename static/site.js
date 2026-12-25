@@ -43,18 +43,26 @@
       trigger.setAttribute('aria-expanded','false');
       if(focus)trigger.focus({preventScroll:true});
     };
+    const showCurrentIssue = focus => {
+      const current = options.find(a => a.hasAttribute('aria-current')) || options[0];
+      if (!current) return;
+      const menu = current.parentElement;
+      const offset = current.getBoundingClientRect().top - menu.getBoundingClientRect().top;
+      menu.scrollTop += offset - (menu.clientHeight - current.offsetHeight) / 2;
+      if (focus) current.focus({preventScroll:true});
+    };
     const openPicker = (focus=false) => {
       closeToc();positionPicker();
       if(nativePopover)picker.showPopover();else picker.classList.add('is-open');
       trigger.setAttribute('aria-expanded','true');
-      if(focus)(options.find(a=>a.hasAttribute('aria-current'))||options[0]).focus({preventScroll:true});
+      showCurrentIssue(focus);
     };
     trigger.setAttribute('aria-expanded','false');
     if(nativePopover){
       picker.addEventListener('beforetoggle',e=>{if(e.newState==='open'){closeToc();positionPicker();}});
       picker.addEventListener('toggle',e=>{
         trigger.setAttribute('aria-expanded',String(e.newState==='open'));
-        if(e.newState==='open'&&pickerKeyboard)(options.find(a=>a.hasAttribute('aria-current'))||options[0]).focus({preventScroll:true});
+        if(e.newState==='open')showCurrentIssue(pickerKeyboard);
       });
     }else{
       trigger.addEventListener('click',e=>pickerOpen()?closePicker():openPicker(e.detail===0));
@@ -141,22 +149,113 @@
       if(e.key==='ArrowLeft'&&list[index-1]){e.preventDefault();show(list[index-1].id,{push:true,focus:true,closeDirectory:true});}
     });
   }
+  function setupShelf(shelf) {
+    const rack = shelf.querySelector('.rack');
+    if (!rack) return;
+    const rail = rack.querySelector('.rack-rail');
+    const books = [...rack.querySelectorAll('[data-volume]')];
+    const views = shelf.querySelector('.views');
+    const steps = shelf.querySelector('.rail-steps');
+    const list = shelf.querySelector('[data-contents]');
+    const year = shelf.querySelector('[data-shelf-year]');
+    const params = new URLSearchParams(location.search);
+    let selected = Math.max(0, books.findIndex(b => b.dataset.volume === params.get('issue')));
+    let index = params.get('view') === 'index';
+
+    function remember() {
+      const url = new URL(location.href);
+      if (index) url.searchParams.set('view','index');
+      else url.searchParams.delete('view');
+      if (selected) url.searchParams.set('issue',books[selected].dataset.volume);
+      else url.searchParams.delete('issue');
+      history.replaceState(history.state, '', url);
+    }
+
+    function reveal() {
+      if (index || shelf.hidden) return;
+      steps.hidden = rail.scrollWidth <= rail.clientWidth + 1;
+      const book = books[selected];
+      // Scroll only the rail. Never move the page or the search field.
+      const center = book.getBoundingClientRect().left + book.offsetWidth / 2;
+      const left = rail.scrollLeft + center - rail.getBoundingClientRect().left - rail.clientWidth / 2;
+      rail.scrollLeft = Math.max(0, left);
+    }
+
+    function render() {
+      rack.hidden = index;
+      if (index) steps.hidden = true;
+      steps.querySelector('[data-step-volume="-1"]').disabled = selected === 0;
+      steps.querySelector('[data-step-volume="1"]').disabled = selected === books.length - 1;
+      list.classList.toggle('is-index',index);
+      year.textContent = books[selected].dataset.year;
+      year.hidden = index && books[0].dataset.year !== books.at(-1).dataset.year;
+      views.querySelectorAll('[data-view]').forEach(b => {
+        b.setAttribute('aria-pressed', String(b.dataset.view === (index ? 'index' : 'shelf')));
+      });
+      books.forEach((book,i) => {
+        book.classList.toggle('is-active', i === selected);
+        book.querySelector('button').setAttribute('aria-expanded', String(i === selected));
+        list.children[i].hidden = !index && i !== selected;
+      });
+    }
+
+    function choose(i) {
+      rack.classList.add('ready');
+      selected = i;
+      render();
+      remember();
+      books[i].querySelector('.book').focus({preventScroll:true});
+      requestAnimationFrame(reveal);
+    }
+    steps.addEventListener('click', event => {
+      const step = event.target.closest('[data-step-volume]');
+      if (step && !step.disabled) choose(selected + Number(step.dataset.stepVolume));
+    });
+    views.hidden = false;
+    views.addEventListener('click', event => {
+      const view = event.target.closest('[data-view]');
+      if (!view) return;
+      rack.classList.remove('ready');
+      index = view.dataset.view === 'index';
+      render();
+      remember();
+      reveal();
+    });
+    books.forEach((book, i) => {
+      book.querySelector('button').addEventListener('click', () => choose(i));
+      book.addEventListener('keydown', event => {
+        if (event.altKey || event.metaKey || event.ctrlKey) return;
+        const target = {ArrowLeft:i-1, ArrowRight:i+1, Home:0, End:books.length-1}[event.key];
+        if (typeof target !== 'number') return;
+        event.preventDefault();
+        if (books[target]) choose(target);
+      });
+    });
+    rail.addEventListener('transitionend', event => {
+      if (event.target === books[selected] && event.propertyName === 'flex-basis') reveal();
+    });
+    window.addEventListener('resize', reveal);
+    render();
+    reveal();
+    return reveal;
+  }
   if(search){
     const shelf=document.querySelector('[data-archive-shelf]'),panel=document.querySelector('[data-search-results]'),list=document.querySelector('[data-result-list]'),count=document.querySelector('[data-search-count]'),empty=document.querySelector('[data-search-empty]'),clear=document.querySelector('[data-search-clear]');
+    const revealShelf=setupShelf(shelf);
     let records,load,seq=0;
     const highlight=(target,text,term)=>{const raw=String(text||''),at=raw.toLowerCase().indexOf(term.toLowerCase());if(at<0||!term){target.textContent=raw;return;}target.append(document.createTextNode(raw.slice(0,at)));const mark=document.createElement('mark');mark.textContent=raw.slice(at,at+term.length);target.append(mark,document.createTextNode(raw.slice(at+term.length)));};
     async function run(){
       const token=++seq,q=search.value.trim(),url=new URL(location.href);
       if(q)url.searchParams.set('q',q);else url.searchParams.delete('q');
       if(url.hash==='#site-search')url.hash='';history.replaceState(history.state,'',url.pathname+url.search+url.hash);
-      clear.hidden=!q;shelf.hidden=!!q;panel.hidden=!q;list.replaceChildren();if(!q)return;
+      clear.hidden=!q;shelf.hidden=!!q;panel.hidden=!q;list.replaceChildren();if(!q){revealShelf?.();return;}
       empty.hidden=true;empty.querySelector('h3').textContent='没有匹配的文献';empty.querySelector('p').textContent='试试遗址、器物、作者或研究主题。';count.textContent='检索中…';
       try{
         if(!records){load=load||fetch(search.dataset.globalSearch).then(r=>{if(!r.ok)throw new Error('index');return r.json();}).catch(e=>{load=undefined;throw e;});records=await load;}
         if(token!==seq)return;
         const term=q.toLowerCase(),matches=records.filter(r=>[r.title,r.original_title,r.citation,r.body,r.period,r.kind].join(' ').toLowerCase().includes(term));count.textContent=matches.length+'篇';empty.hidden=matches.length>0;
         matches.forEach(r=>{const a=document.createElement('a');a.className='result-item';a.href=root+r.url;const date=document.createElement('span');date.className='result-date';date.textContent=r.issue_label||r.issue_id||'';const body=document.createElement('div'),meta=document.createElement('div');meta.className='result-meta';meta.textContent=[r.period,r.kind].filter(Boolean).join(' · ');const title=document.createElement('h3');highlight(title,r.title,q);const p=document.createElement('p'),full=String(r.body||'').replace(/\s+/g,' '),i=full.toLowerCase().indexOf(term),start=Math.max(0,i-35);highlight(p,(start?'…':'')+full.slice(start,start+130)+(full.length>start+130?'…':''),q);body.append(meta,title,p);a.append(date,body,icon('arrow-up-right'));list.append(a);});
-      }catch{if(token!==seq)return;count.textContent='暂时无法检索';empty.hidden=false;empty.querySelector('h3').textContent='检索索引未能加载';empty.querySelector('p').textContent='请稍后重试，也可从刊期卡片进入阅读。';shelf.hidden=false;}
+      }catch{if(token!==seq)return;count.textContent='暂时无法检索';empty.hidden=false;empty.querySelector('h3').textContent='检索索引未能加载';empty.querySelector('p').textContent='请稍后重试，也可从下方选择刊期。';shelf.hidden=false;}
     }
     search.addEventListener('input',run);document.querySelector('[data-search-form]').addEventListener('submit',e=>{e.preventDefault();run();});
     const reset=()=>{search.value='';run();};clear.addEventListener('click',()=>{reset();search.focus();});document.querySelector('[data-search-close]').addEventListener('click',reset);

@@ -1,9 +1,12 @@
 # 页面图片与图标
 
-归档卡片采用对应刊期的真实考古图片，图片题注、出处与原始页面统一登记于`config/covers.json`。图像的裁切仅用于封面排版，不作器物形制或遗址布局的补绘。正文原图保留来源说明，可点击查看。
+书架封面优先使用当期材料中的照片。图注说明画面内容，图源在下方另起一行，以小字标出。读者可在本期目录底部打开「封面图片来源」。裁切仅用于排版，保留原图、标尺及必要的识别信息。
+
+在 [封面设置](../config/covers.json) 中以刊期日期为键，填写图片路径（`src`）、画面描述（`alt`）、图注（`caption`）、署名及图号（`credit`）和原始页面（`source_url`）。有明确使用许可时，另填许可名称（`license`）与链接（`license_url`）。可用 `credit_note` 补充图版出处或节选说明。
 
 | 本地文件 | 内容与来源 |
 | --- | --- |
+| `static/covers/lailileke-fig3.png` | Yuqi Li 等，[来利勒克灌溉系统研究](https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6#f3)，《Antiquity》，2026 年，图 3（Y. Li）。封面按版面节选右上方的图 3b，显示旧渠床的线状凹陷。保留原图与现场标尺。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `static/covers/wenwu-2026-10-cover.jpg` | 周原M11出土铜觥，《文物》2026年第10期封面配图；[期刊页面](https://www.wenwu.com/newsinfo/11369093.html) |
 | `static/covers/shimao-huangchengtai.png` | 石峁皇城台，Antiquity；[原文页面](https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A) |
 | `static/figures/m51-chamber.png` | 长安樱花一路M51出土三彩，央视新闻；沿用首期已有配图与出处 |
@@ -16,6 +19,12 @@
 `static/covers/cream-paper.png`与`mustard-paper.png`为模型生成的装饰性纸张纹理，仅用于页面背景，不表示考古材料。
 
 `static/icons/`采用[Feather](https://github.com/feathericons/feather)图标，MIT许可文本随图标保存在`static/icons/LICENSE.txt`。
+
+## 书架装帧
+
+每期从所收文章中选取一个主题，写入 `config/covers.json` 的 `topic`，建议不超过八个汉字。书脊和刊期选择器共用这一短题，目录保留文章原有标题。未指定短题时，书脊显示首篇的时代，封面使用首篇标题。未选颜色时，系统按刊期自动选色。
+
+有照片的刊期优先使用照片。无照片时，可在 `motif` 中选用 `cong`（方圆）、`grain`（木纹）或 `orbit`（交叠曲线）。这些图案为本站绘制的装饰图形，仅用于封面，不作为遗址、器物或测年结果的图示。
 
 ## 网页用图
 

@@ -1,6 +1,7 @@
 """Generate static Pages site from checked issues."""
 from __future__ import annotations
 import html,json,re
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -40,7 +41,12 @@ def prepare(issue):
     item['year']=stamp[:4]
     item['records_count']=len(item['records'])
     item['label']=f"{int(stamp[5:7])}.{stamp[8:10]}" if re.fullmatch(r'\d{4}-\d{2}-\d{2}',stamp) else stamp
-    item['cover']=COVERS.get(item.get('id'),{})
+    item['cover']=dict(COVERS.get(item.get('id'),{}))
+    # Date-based defaults keep unillustrated issues distinct as the archive grows.
+    if item.get('date') and not item['cover'].get('tone'):
+        week = date.fromisoformat(item['date']).toordinal() // 7
+        tones = ('jade', 'flax', 'indigo', 'cinnabar', 'bronze', 'slate', 'clay')
+        item['cover']['tone'] = tones[week % len(tones)]
     if item['cover'].get('first'):item['label']='9.01—10.14'
     item['reader_label']=item['label']+(' · 首期' if item['cover'].get('first') else '')
     groups=[]

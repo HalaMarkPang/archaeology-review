@@ -3,10 +3,10 @@
 {% block content %}
 <section class="reader reader-page" data-issue-reader>
   <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
-  <header class="reader-header"><a class="return-button" href="{{ base }}archive/index.html" aria-label="返回往期" data-archive-return>{{ icon('arrow-left') }}<span>返回往期</span></a><div class="reader-brand"><span class="reader-wordmark">考古-周刊</span><span class="reader-separator">/</span><button type="button" class="issue-switch" popovertarget="issue-picker" aria-haspopup="dialog" aria-controls="issue-picker" aria-label="切换刊期，当前{{ issue.reader_label }}" data-issue-trigger><span class="issue-current">{{ issue.reader_label }}</span>{{ icon('chevron-down') }}</button></div><a class="reader-search icon-button" href="{{ base }}archive/index.html#site-search" aria-label="跨期检索">{{ icon('search') }}</a></header>
+  <header class="reader-header"><a class="return-button" href="{{ base }}archive/index.html" aria-label="返回往期" data-archive-return>{{ icon('arrow-left') }}<span>返回往期</span></a><div class="reader-brand"><span class="reader-wordmark">考古-周刊</span><span class="reader-separator">/</span><button type="button" class="issue-switch" popovertarget="issue-picker" aria-haspopup="dialog" aria-controls="issue-picker" aria-label="切换刊期，当前{{ issue.reader_label }}" data-issue-trigger><span class="issue-current">{{ issue.reader_label }}</span>{{ icon('chevron-down') }}</button></div><button type="button" class="mobile-toc-button" data-mobile-toc aria-expanded="false" aria-controls="reader-toc">{{ icon('list') }}<span class="sr-only">本期目录</span></button><a class="reader-search icon-button" href="{{ base }}archive/index.html#site-search" aria-label="跨期检索">{{ icon('search') }}</a></header>
   <div class="issue-picker" id="issue-picker" popover="auto" role="dialog" aria-labelledby="issue-picker-title" data-issue-picker>
     <div class="issue-picker-heading"><h2 id="issue-picker-title">选择刊期</h2><button type="button" aria-label="关闭刊期列表" popovertarget="issue-picker" popovertargetaction="hide" data-picker-close>{{ icon('x') }}</button></div>
-    <nav class="issue-picker-list" aria-label="刊期列表">{% for item in issues|default([issue]) %}<a href="{{ base }}issues/{{ item.id }}.html" class="issue-option{% if item.id == issue.id %} is-current{% endif %}"{% if item.id == issue.id %} aria-current="page"{% endif %} data-issue-option><span><span class="issue-option-date">{{ item.label }}</span><span class="issue-option-meta">{{ item.year }}年 · {% if item.cover.first %}首期 · {% endif %}{{ item.records|length }}篇</span></span>{% if item.id == issue.id %}<span class="issue-option-current">阅读中</span>{% endif %}</a>{% endfor %}</nav>
+    <nav class="issue-picker-list" aria-label="刊期列表">{% for item in issues|default([issue]) %}<a href="{{ base }}issues/{{ item.id }}.html" class="issue-option tone-{{ item.cover.tone or 'jade' }}{% if item.id == issue.id %} is-current{% endif %}"{% if item.id == issue.id %} aria-current="page"{% endif %} data-issue-option><span><span class="issue-option-date">{{ item.label }}{% if item.cover.topic %}<span class="issue-topic">{{ item.cover.topic }}</span>{% endif %}</span><span class="issue-option-meta">{{ item.year }}年 · {% if item.cover.first %}首期 · {% endif %}{{ item.records|length }}篇</span></span>{% if item.id == issue.id %}<span class="issue-option-current">阅读中</span>{% endif %}</a>{% endfor %}</nav>
     <a class="issue-picker-all" href="{{ base }}archive/index.html">查看全部往期 {{ icon('arrow-up-right') }}</a>
   </div>
   <div class="reader-layout">
@@ -15,6 +15,9 @@
       <form class="toc-search" role="search" data-toc-search-form>{{ icon('search') }}<label class="sr-only" for="record-search">检索本期文献</label><input type="search" id="record-search" placeholder="检索本期" data-record-search autocomplete="off"><button type="button" aria-label="清空本期检索" data-record-clear hidden>{{ icon('x') }}</button></form><button type="button" class="toc-reset" data-filter-reset hidden>清除筛选</button><p class="toc-empty" data-toc-empty hidden>目录没有匹配项，可清除筛选后重选。</p>
       <ol>{% for r in issue.records %}<li data-toc-row data-period="{{ r.period }}"><a href="#{{ r.id }}" data-toc-id="{{ r.id }}"{% if loop.first %} class="selected" aria-current="true"{% endif %}><span class="toc-index">{{ '%02d'|format(loop.index) }}</span><span>{{ r.headline or r.title }}</span></a></li>{% endfor %}</ol>
       {% if issue.cover.source_url %}<a class="cover-source" href="{{ issue.cover.source_url }}" target="_blank" rel="noopener noreferrer">封面图片来源 {{ icon('external-link') }}</a>{% endif %}
+      {% if issue.cover.license_url %}
+      <p class="cover-license">{{ issue.cover.credit }}{% if issue.cover.credit_note %}，{{ issue.cover.credit_note }}{% endif %}。<a href="{{ issue.cover.license_url }}" target="_blank" rel="noopener noreferrer">{{ issue.cover.license }}</a></p>
+      {% endif %}
     </aside>
     <main class="reading-scroll" id="main" tabindex="-1" data-reading-scroll>
     {% for r in issue.records %}
@@ -32,6 +35,6 @@
     {% endfor %}
     </main>
   </div>
-  <button type="button" class="mobile-toc-button" data-mobile-toc aria-expanded="false" aria-controls="reader-toc">{{ icon('list') }}<span>本期目录</span></button><button type="button" class="back-top icon-button" data-back-top aria-label="返回文章顶部" hidden>{{ icon('arrow-up') }}</button>
+  <button type="button" class="back-top icon-button" data-back-top aria-label="返回文章顶部" hidden>{{ icon('arrow-up') }}</button>
 </section>
 {% endblock %}

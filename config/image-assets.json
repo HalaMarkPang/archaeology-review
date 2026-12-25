@@ -40,6 +40,21 @@
       }
     ]
   },
+  "static/covers/lailileke-fig3.png": {
+    "src": "static/covers/lailileke-fig3-1063w.webp",
+    "width": 1063,
+    "height": 796,
+    "variants": [
+      {
+        "src": "static/covers/lailileke-fig3-640w.webp",
+        "width": 640
+      },
+      {
+        "src": "static/covers/lailileke-fig3-1063w.webp",
+        "width": 1063
+      }
+    ]
+  },
   "static/covers/shimao-huangchengtai.png": {
     "src": "static/covers/shimao-huangchengtai-1063w.webp",
     "width": 1063,

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560">
+  <defs>
+    <g id="face" stroke="#efd595" fill="none">
+      <rect width="212" height="212" x="-106" y="-106" stroke-width="3" rx="10"/>
+      <rect width="198" height="198" x="-99" y="-99" rx="7"/>
+      <circle r="93" stroke-width="2"/><circle r="88"/><circle r="84"/><circle r="80" stroke-width="3"/>
+      <circle r="71" stroke-width="8"/><circle r="63" stroke-width="1.5"/><circle r="59"/>
+      <rect width="79" height="79" x="-39.5" y="-39.5" stroke-width="2"/>
+    </g>
+  </defs>
+  <g transform="translate(214,318)">
+    <use href="#face" transform="rotate(45)" opacity=".65"/>
+    <use href="#face" transform="scale(1.22)" opacity=".45"/>
+    <use href="#face"/>
+  </g>
+</svg>

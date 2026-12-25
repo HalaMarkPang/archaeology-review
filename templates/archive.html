@@ -1,27 +1,117 @@
 {% extends "base.html" %}
 {% from "macros.html" import icon, photo, brand_mark with context %}
+
+{% macro binding(item) %}
+  <span class="binding" aria-hidden="true">
+    <span class="spine-date">{{ '首期' if item.cover.first else item.label }}</span>
+    <span class="spine-topic">{{ item.cover.topic or item.records[0].period }}</span>
+  </span>
+{% endmacro %}
+
+{% macro front(item, latest) %}
+  {% set topic = item.cover.topic or item.records[0].headline or item.records[0].title %}
+  <span class="jacket{% if item.cover.src %} photographic{% endif %}">
+    {% if item.cover.src %}
+      <span class="jacket-photo{% if item.cover.panel %} {{ item.cover.panel }}{% endif %}{% if item.cover.first %} first-photo{% endif %}{% if item.cover.bronze %} bronze-photo{% endif %}{% if item.cover.portrait %} portrait-photo{% endif %}">
+        {{ photo(item.cover.src, item.cover.alt, '(max-width:600px) 125vw, 650px' if item.cover.panel else '(max-width:600px) 66vw, 330px', lazy=not latest, priority='high' if latest else 'auto') }}
+      </span>
+    {% else %}
+      <span class="print motif-{{ item.cover.motif or 'orbit' }}{% if not item.cover.topic %} motif-generic{% endif %}" aria-hidden="true"></span>
+    {% endif %}
+    <span class="jacket-imprint">考古-周刊 <span>{{ item.year }} / {{ '首期' if item.cover.first else item.label }}</span></span>
+    <span class="jacket-title{% if topic|length > 6 %} long-title{% endif %}">{{ topic }}</span>
+    {% if item.cover.src %}
+      <span class="jacket-credit">
+        {% if item.cover.caption %}<span>{{ item.cover.caption }}</span>{% endif %}
+        <small>图源：{{ item.cover.credit }}</small>
+      </span>
+    {% endif %}
+  </span>
+{% endmacro %}
+
 {% block content %}
-<div class="archive">
+<div class="archive library">
   <header class="site-header">
     <a class="brand" href="../index.html" aria-label="考古-周刊首页">{{ brand_mark() }}<span>考古-周刊</span></a>
-    <nav aria-label="主导航"><a class="nav-latest" href="../index.html">本期</a><span class="archive-pill" aria-current="page">往期</span></nav>
+    <nav aria-label="主导航"><a href="../index.html">本期</a><span aria-current="page">往期</span></nav>
+    <div class="search-area">
+      <form class="search-pill" role="search" data-search-form>
+        {{ icon('search') }}
+        <label class="sr-only" for="site-search">检索所有刊期文献</label>
+        <input id="site-search" placeholder="检索文献" type="search" autocomplete="off" data-global-search="../search-index.json">
+        <button class="clear-search" type="button" aria-label="清空检索" data-search-clear hidden>{{ icon('x') }}</button>
+      </form>
+    </div>
   </header>
   <main class="archive-main" id="main" tabindex="-1">
-    <div class="archive-heading"><h1>往期</h1>{% if issues %}<div class="archive-year">{{ issues[0].year }}</div>{% endif %}
-      <div class="search-area"><form class="search-pill" role="search" data-search-form>{{ icon('search') }}<label class="sr-only" for="site-search">检索所有刊期文献</label><input id="site-search" placeholder="检索文献" type="search" autocomplete="off" data-global-search="../search-index.json"><button class="clear-search" type="button" aria-label="清空检索" data-search-clear hidden>{{ icon('x') }}</button></form></div>
-    </div>
-    <section class="search-results" data-search-results aria-label="检索结果" hidden><div class="results-top"><h2>检索结果 <span data-search-count aria-live="polite"></span></h2><button type="button" data-search-close><span>返回往期</span>{{ icon('x') }}</button></div><div class="result-list" data-result-list></div><div class="search-empty" data-search-empty hidden><h3>没有匹配的文献</h3><p>试试遗址、器物、作者或研究主题。</p></div></section>
-    <div data-archive-shelf>
-    <p class="archive-guide">选择一期，开始阅读 {{ icon('arrow-right') }}</p>
-    <section class="shelf shelf-grid" aria-label="往期刊期">
-    {% for item in issues %}
-      <a class="issue-card card-{{ loop.index0 % 3 }}{% if item.cover.first %} first-issue{% endif %}" href="../issues/{{ item.id }}.html" aria-label="翻开{{ item.label }}，{{ item.records|length }}篇">
-      {% if item.cover.src %}<div class="cover-photo{% if item.cover.bronze %} bronze-photo{% endif %}{% if item.cover.portrait %} cover-portrait{% endif %}">{{ photo(item.cover.src, item.cover.alt, '(max-width:600px) calc(100vw - 70px), (max-width:900px) 42vw, 29vw', lazy=not loop.first, priority='high' if loop.first else 'auto') }}</div><div class="cover-caption"><span>{{ item.cover.caption }}</span><span>图源：{{ item.cover.credit }}</span></div>
-      {% else %}<div class="cover-type"><p>考古-周刊</p><p class="cover-date">{{ item.label }}</p><h3>{{ item.records[0].headline or item.records[0].title }}</h3></div>{% endif %}
-      <div class="card-content"><h2>{{ item.label }}</h2><p class="issue-meta">{{ item.year }} · {% if item.cover.first %}首期 · {% endif %}{{ item.records|length }}篇</p>{% if item.cover.headlines %}<div class="card-headlines">{% for line in item.cover.headlines %}<p>{{ line }}</p>{% endfor %}</div>{% endif %}<span class="open-issue">翻开本期 {{ icon('arrow-up-right') }}</span></div>
-      </a>
-    {% endfor %}
+    <section class="search-results" data-search-results aria-label="检索结果" hidden>
+      <div class="results-top">
+        <h2>检索结果 <span data-search-count aria-live="polite"></span></h2>
+        <button type="button" aria-label="返回往期" data-search-close><span>返回往期</span>{{ icon('x') }}</button>
+      </div>
+      <div class="result-list" data-result-list></div>
+      <div class="search-empty" data-search-empty hidden><h3>没有匹配的文献</h3><p>试试遗址、器物、作者或研究主题。</p></div>
     </section>
+    <div data-archive-shelf>
+      <div class="library-title">
+        <h1>往期</h1>
+        {% if issues %}
+        <span class="library-year" data-shelf-year>{{ issues[0].year }}</span>
+        <div class="rail-steps" hidden>
+          <button type="button" aria-label="较新一期" data-step-volume="-1">{{ icon('chevron-left') }}</button>
+          <button type="button" aria-label="较早一期" data-step-volume="1">{{ icon('chevron-right') }}</button>
+        </div>
+        <div class="views" role="group" aria-label="浏览方式" hidden>
+          <button type="button" data-view="shelf" aria-pressed="true">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3v14M6 3v14M10 3v14M13 4l4 13"/></svg>书架
+          </button>
+          <button type="button" data-view="index" aria-pressed="false">{{ icon('list') }}目录</button>
+        </div>
+        {% endif %}
+      </div>
+      {% if issues %}
+      <section class="rack" aria-label="按刊期选阅" hidden>
+        <div class="rack-rail">
+          <ol class="rack-books">
+            {% for item in issues %}
+            <li class="volume tone-{{ item.cover.tone or 'jade' }}{% if loop.first %} is-active{% endif %}"
+                data-volume="{{ item.id }}" data-year="{{ item.year }}">
+              <button type="button" class="spine" aria-label="查看{{ item.reader_label }}目录，{{ item.cover.topic or item.records[0].period }}"
+                      aria-controls="contents-{{ item.id }}" aria-expanded="{{ 'true' if loop.first else 'false' }}">
+                {{ binding(item) }}
+              </button>
+              <a class="book" href="../issues/{{ item.id }}.html" aria-label="翻开{{ item.reader_label }}，{{ item.records|length }}篇">
+                {{ front(item, loop.first) }}
+              </a>
+            </li>
+            {% endfor %}
+          </ol>
+        </div>
+      </section>
+      <div class="issue-list" data-contents>
+        {% for item in issues %}
+        <section class="contents tone-{{ item.cover.tone or 'jade' }}" id="contents-{{ item.id }}" aria-labelledby="date-{{ item.id }}">
+          <div class="issue-heading">
+            <a class="issue-open" href="../issues/{{ item.id }}.html">
+              <h2 id="date-{{ item.id }}"{% if item.cover.first %} class="long-date"{% endif %}>{{ item.label }}</h2>
+              <span>{{ item.year }}年 · {% if item.cover.first %}首期 · {% endif %}{{ item.records|length }}篇</span>
+            </a>
+            <a class="read-link" href="../issues/{{ item.id }}.html">阅读本期 {{ icon('arrow-up-right') }}</a>
+          </div>
+          <ol class="contents-entries">
+            {% for r in item.records %}
+            <li><a href="../issues/{{ item.id }}.html#{{ r.id }}">
+              <span class="entry-no">{{ '%02d'|format(loop.index) }}</span>
+              <span class="entry-title">{{ r.headline or r.title }}</span>
+              <span class="entry-period">{{ r.period }}</span>
+              {{ icon('arrow-up-right') }}
+            </a></li>
+            {% endfor %}
+          </ol>
+        </section>
+        {% endfor %}
+      </div>
+      {% else %}<p>尚无正式刊期</p>{% endif %}
     </div>
   </main>
 </div>
