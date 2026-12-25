@@ -1,0 +1,351 @@
+{
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "issue_no": "考古-周刊 · 2026-12-25",
+  "period": "2026-12-18 — 2026-12-25",
+  "source_window": {
+    "start": "2026-12-18",
+    "end": "2026-12-25",
+    "start_at": "2026-12-18T12:00:00+08:00",
+    "end_at": "2026-12-25T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "start_exclusive": true,
+    "end_inclusive": true
+  },
+  "intro": "本期编选在固定周度窗口内公布的考古材料与研究。",
+  "is_sample": false,
+  "records": [
+    {
+      "id": "27ace74a2bac7ee7",
+      "title": "Materialising Mongol frontier policy: a possible Yuan-dynasty tuntian colony near Qiemo, Xinjiang",
+      "doi": "10.15184/aqy.2026.10496",
+      "authors": "Yuqi Li, Rongling Sun, Xiaolong Lin, Xialei Liu, Haiming Li, Xin Jia",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.15184/aqy.2026.10496",
+      "publication": "Antiquity，2026-12-21",
+      "headline": "来利勒克渠系或为元代屯田",
+      "core": "Yuqi Li、Rongling Sun、Xiaolong Lin、Xialei Liu、Haiming Li、Xin Jia重新调查了新疆南部来利勒克的灌溉系统。来利勒克位于Kunlun Mountains北麓、塔里木盆地东南缘，紧邻Qiemo绿洲西南。绿洲靠Cherchen河维持农业，来利勒克则处在现今绿洲范围之外的荒原上。作者用CORONA影像和多时相Google Earth影像测绘渠道，并到选定地点核对判读；两条主支上游端做了RTK高程测量。原先暴露的渠道剖面未能再找到，于是清理了遗址北部一处道路切口，露出新的剖面，并在靠近渠底处取得一段干燥芦苇，送去做碳十四测年。\n\n调查显示渠道系统比以往认识的更大。图4所示主要渠道合计长约243公里；保存较差的次要渠道未计入这一长度。把最外侧渠端连接起来，灌溉网络最大范围的近似多边形约8000公顷。系统由两条下游汇合的树枝状主支构成。两条主支上游端相距约1公里，RTK测得高差仅3米，作者据此推测它们或曾从一条后来被流水侵蚀掉的主渠分开。作者写明，水如何从该地区唯一的大河Cherchen河引出，仍不确定。灌溉范围内还辨认出房屋、田地痕迹，以及可能的圆形蓄水设施。\n\n渠底附近芦苇样品LLLK-q1-Reed的常规年代为709±18 BP，实验室编号LZU241681。用IntCal20校正后，样品落在公元1271–1377年（95.4%概率），其中93%的概率落在公元1271–1300年，相当于元代早期。作者写明，这是与该系统相关的第一项直接年代证据，但单一样品不能为整个渠网定年。作者认为，年代、历史与环境证据支持把来利勒克灌溉系统与元代屯田联系起来。历史文献记载公元1287年在Cherchen附近设立屯田，作者把它看作来利勒克已测年代活动的一个可能背景。四条测得渠道的估计比降都较缓，约0.3–0.5%，作者据此推测这是顺着冲积扇自然坡度的重力引水系统。渠系位于现今Qiemo绿洲之外，作者认为这或反映一种空间与经济上的区分策略：在主绿洲地带以外开垦，元代当局看来是在限制对稀缺水和土地竞争的同时，开辟新的农业空间。",
+      "significance": "这段渠系的规模和形态，使元代在塔里木盆地边缘如何落实屯田，可以按渠道长度、比降和位置来讨论。主要渠道合计约243公里，灌溉范围约8000公顷，作者据此认为这样的树枝状网络需要集中管理劳力、维护和分水，并把它与元代屯田的军事组织和大规模农业生产联系起来。芦苇测年与元代早期相符，但作者同时写明单一样品不能为整个渠网定年；历史文献中公元1287年Cherchen附近的屯田，只是作者提出的一个可能背景。渠系紧邻现今Qiemo绿洲外侧，作者提出这或是在主绿洲之外另辟农业空间、并限制水土竞争的安排。这些材料使元代在新疆南部的屯田可以对照具体的渠道遗存，讨论其工程形态与选址。",
+      "period": "宋元明",
+      "kind": "研究论文",
+      "material_type": "期刊论文全文",
+      "field": "科技考古",
+      "source_status": "已核对全文",
+      "limits": "已核对Cambridge Core开放获取全文及该页中英文摘要。正文采用文章中文摘要所给的来利勒克、塔里木盆地、元代。Qiemo、Cherchen、Kunlun Mountains未在中文摘要中给出汉字，正文保留原拼写。文章参考文献中的《且末县来利勒克遗址群考古调查报告》出现且末，但本文中文摘要未把遗址写作且末，正文不据此改写地名。单一样品不能为整个渠网定年，按作者原话保留。文章类型为Project Gallery。",
+      "evidence": [
+        "发表日期为2026-12-21，该日处于窗口起止两个周五之间。Cambridge Core页面写明Published online 21 December 2026。",
+        "正文所据材料性质：全文。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-25",
+        "generated_at": "2026-12-25T12:22:00+08:00"
+      },
+      "claims": [
+        {
+          "text": "来利勒克渠系或为元代屯田",
+          "supports": [
+            {
+              "quote": "Radiocarbon dating and historical evidence suggest that it formed the agricultural infrastructure of a Yuan-dynasty (AD 1271–1368) tuntian colony",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "推测该灌溉系统为元代(公元 1271—1368 年)屯田遗存",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            }
+          ]
+        },
+        {
+          "text": "Yuqi Li、Rongling Sun、Xiaolong Lin、Xialei Liu、Haiming Li、Xin Jia重新调查了新疆南部来利勒克的灌溉系统。来利勒克位于Kunlun Mountains北麓、塔里木盆地东南缘，紧邻Qiemo绿洲西南。绿洲靠Cherchen河维持农业，来利勒克则处在现今绿洲范围之外的荒原上。作者用CORONA影像和多时相Google Earth影像测绘渠道，并到选定地点核对判读；两条主支上游端做了RTK高程测量。原先暴露的渠道剖面未能再找到，于是清理了遗址北部一处道路切口，露出新的剖面，并在靠近渠底处取得一段干燥芦苇，送去做碳十四测年。",
+          "supports": [
+            {
+              "quote": "Lailileke lies in the northern foothills of the Kunlun Mountains on the south-eastern margin of the Tarim Basin, immediately south-west of the Qiemo oasis",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Sustained by the Cherchen River, the oasis supports agriculture and other vegetation",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Lailileke lies beyond its present lim- its in a barren landscape",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "CORONA and multitemporal Google Earth imagery were used to map the extent of the canals",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "visits to selected locations confirmed their interpretation",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Real-time kinematic (RTK) measurements were taken at the upstream ends of the two major branches",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "a road cut in the north- ern part of the site was cleaned to expose a new cross-section",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "A fragment of desiccated reed recovered near the canal bed in this section was submitted for radiocarbon dating",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            }
+          ]
+        },
+        {
+          "text": "调查显示渠道系统比以往认识的更大。图4所示主要渠道合计长约243公里；保存较差的次要渠道未计入这一长度。把最外侧渠端连接起来，灌溉网络最大范围的近似多边形约8000公顷。系统由两条下游汇合的树枝状主支构成。两条主支上游端相距约1公里，RTK测得高差仅3米，作者据此推测它们或曾从一条后来被流水侵蚀掉的主渠分开。作者写明，水如何从该地区唯一的大河Cherchen河引出，仍不确定。灌溉范围内还辨认出房屋、田地痕迹，以及可能的圆形蓄水设施。",
+          "supports": [
+            {
+              "quote": "The survey revealed a much larger canal system than previously recognised",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "The major canals shown in Figure 4 have a combined length of approximately 243km",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Additional minor channels were also recorded, although many are poorly preserved and were therefore excluded from this estimate",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "covering roughly 8000ha",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "The system comprises two major dendritic branches that converge downstream",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "differ in elevation by only 3m, suggesting that they may have diverged from a single main canal subsequently removed by fluvial erosion",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "How water was diverted from the Cherchen River—the only major river in the area—remains uncertain",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Traces of houses, fields (Figure 5b) and possible circular reservoirs were also identified within the irri- gated area",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            }
+          ]
+        },
+        {
+          "text": "渠底附近芦苇样品LLLK-q1-Reed的常规年代为709±18 BP，实验室编号LZU241681。用IntCal20校正后，样品落在公元1271–1377年（95.4%概率），其中93%的概率落在公元1271–1300年，相当于元代早期。作者写明，这是与该系统相关的第一项直接年代证据，但单一样品不能为整个渠网定年。作者认为，年代、历史与环境证据支持把来利勒克灌溉系统与元代屯田联系起来。历史文献记载公元1287年在Cherchen附近设立屯田，作者把它看作来利勒克已测年代活动的一个可能背景。四条测得渠道的估计比降都较缓，约0.3–0.5%，作者据此推测这是顺着冲积扇自然坡度的重力引水系统。渠系位于现今Qiemo绿洲之外，作者认为这或反映一种空间与经济上的区分策略：在主绿洲地带以外开垦，元代当局看来是在限制对稀缺水和土地竞争的同时，开辟新的农业空间。",
+          "supports": [
+            {
+              "quote": "Radiocarbon dating of the reed fragment yielded a conventional age of 709±18 BP (sample LLLK-q1-Reed; lab code LZU241681)",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Calibration using IntCal20 places the sample between AD 1271–1377 (95.4% probability), with 93% of the probability fall- ing within AD 1271–1300, corresponding to the early Yuan period",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "This provides the first direct chronological evidence associated with the system, although a single sample cannot date the whole network",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Chronological, historical and environmental evidence support the association of the Lailileke irrigation system with a Yuan-period tuntian colony",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "historical sources record the establishment of a tuntian near Cherchen in AD 1287 (Chen 2001), providing a plausible context for the dated activity at Lailileke",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Estimated gradients of the four measured canals are consistently gentle (around 0.3–0.5%; Figure 5a, Table 1), suggesting a gravity-fed sys- tem following the natural slope of the alluvial surface",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "the placement of the irrigation system—immediately outside the present Qiemo oasis—may reflect a strategy of spatial and economic differentiation",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "By reclaiming land beyond the main oasis zone rather than incorporating the deployed population directly into existing agricultural communities",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "Yuan authorities appear to have created a new agricultural niche while limiting competition over scarce water and land resources",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            }
+          ]
+        },
+        {
+          "text": "这段渠系的规模和形态，使元代在塔里木盆地边缘如何落实屯田，可以按渠道长度、比降和位置来讨论。主要渠道合计约243公里，灌溉范围约8000公顷，作者据此认为这样的树枝状网络需要集中管理劳力、维护和分水，并把它与元代屯田的军事组织和大规模农业生产联系起来。芦苇测年与元代早期相符，但作者同时写明单一样品不能为整个渠网定年；历史文献中公元1287年Cherchen附近的屯田，只是作者提出的一个可能背景。渠系紧邻现今Qiemo绿洲外侧，作者提出这或是在主绿洲之外另辟农业空间、并限制水土竞争的安排。这些材料使元代在新疆南部的屯田可以对照具体的渠道遗存，讨论其工程形态与选址。",
+          "supports": [
+            {
+              "quote": "The major canals shown in Figure 4 have a combined length of approximately 243km",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "covering roughly 8000ha",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "The extensive, dendritic network would have required centralised management of labour, maintenance and water allocation, consistent with the military-led organisation and large-scale agricultural production of Yuan tuntian colonies",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "a single sample cannot date the whole network",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "providing a plausible context for the dated activity at Lailileke",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "may reflect a strategy of spatial and economic differentiation",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            },
+            {
+              "quote": "为研究元代在塔里木盆地 的边疆屯垦活动提供了罕见的考古学证据",
+              "url": "https://www.cambridge.org/core/journals/antiquity/article/materialising-mongol-frontier-policy-a-possible-yuandynasty-tuntian-colony-near-qiemo-xinjiang/9E46DA2824B26E853314C6E316A012E6",
+              "source_hash": "62e76e0ae94d0e1c25457bad5bbf19d5f04da370ab1217a5fcbe26bec208e72f"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-25T12:23:10+08:00",
+        "record_digest": "02462261354b3d3ffaad2b6ab441f7888d7afcd4fd785dd591e8780b574355f0",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Cambridge Core开放获取全文及该页中英文摘要重读终稿。标题保留“或为”，与suggest、推测一致。单一样品不能为整个渠网定年、主渠分流用“或曾”、引水方式仍不确定、圆形蓄水设施用“可能”、1287年屯田为可能背景、绿洲外侧选址用“或反映”、元代当局用“看来”，均未升级。来利勒克、塔里木盆地、元代取自中文摘要；Qiemo、Cherchen、Kunlun Mountains保留原拼写，未据参考文献中的且末改写。复核时把“南疆”改为中文摘要所用的“新疆南部”，并把引水方式不明改成作者写明的不确定。"
+      }
+    },
+    {
+      "id": "41699e090aa46ef8",
+      "title": "Resolving the century-long Dunhuang debate: Radiocarbon modeling places the closure of the Library Cave at AD 1002–1022",
+      "doi": "10.1073/pnas.2613556123",
+      "authors": "Qinglin Guo, Alan Mark Pollard, Yanlin Zhao, Francesca Monteith, Xiaogang Zhang, Zongren Yu, Richard Staff, Bomin Su, Ruiliang Liu",
+      "published_date": "2026-12-21",
+      "url": "https://doi.org/10.1073/pnas.2613556123",
+      "publication": "Proceedings of the National Academy of Sciences，2026-12-21",
+      "headline": "封闭泥皮定在1002至1022年",
+      "core": "Qinglin Guo、Alan Mark Pollard、Yanlin Zhao、Francesca Monteith、Xiaogang Zhang、Zongren Yu、Richard Staff、Bomin Su、Ruiliang Liu讨论Dunhuang Mogao的Library Cave（Cave 17）。该窟发现时有逾6万件文稿与艺术品，一百多年来学界争论它何时、因何被封闭。作者用碳十四测年，把泥皮地层与最晚一件写本的年代一并纳入贝叶斯模型，以求为实际封闭行为提供直接的年代证据。结果显示，封闭泥皮的年代为校正后公元1002–1022年（95.4%概率），从而把较早的营建与重修段落同最终封闭事件区分开来。作者认为，这一新年代排除了若干与较晚入侵相联系的长期说法，并把争论收束到Return-to-Allegiance Army这一政权及其跨区域佛教网络在十一世纪早期的制度选择上。",
+      "significance": "把封闭泥皮定在校正后公元1002–1022年，使Library Cave的最终封闭可以与较早的营建、重修分开讨论。作者据此排除若干与较晚入侵相连的说法，并将问题收束到Return-to-Allegiance Army及其跨区域佛教网络在十一世纪早期的制度选择。作者把这一结果写成对实际封闭行为的直接年代证据，并把较早的营建、重修与最终封闭区分开来。",
+      "period": "宋元明",
+      "kind": "研究论文",
+      "material_type": "期刊论文公开摘要",
+      "field": "科技考古",
+      "source_status": "已核对公开摘要",
+      "limits": "仅核对Crossref收录的公开摘要，未见PNAS全文。摘要把地点写作Dunhuang Mogao、Library Cave（Cave 17），政权写作Return-to-Allegiance Army，未给汉字名称，正文不予译写。校正年代为公元1002–1022年，处于十一世纪早期，故归入宋元明；摘要未写王朝名称。文章以碳十四测年与贝叶斯模型讨论洞窟封闭年代，故领域标为科技考古。",
+      "evidence": [
+        "发表日期为2026-12-21，该日处于窗口起止两个周五之间。",
+        "正文所据材料性质：公开摘要。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2026-12-25",
+        "generated_at": "2026-12-25T12:22:00+08:00"
+      },
+      "claims": [
+        {
+          "text": "封闭泥皮定在1002至1022年",
+          "supports": [
+            {
+              "quote": "The results date the sealing plaster to cal AD 1002–1022 (95.4% probability)",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            }
+          ]
+        },
+        {
+          "text": "Qinglin Guo、Alan Mark Pollard、Yanlin Zhao、Francesca Monteith、Xiaogang Zhang、Zongren Yu、Richard Staff、Bomin Su、Ruiliang Liu讨论Dunhuang Mogao的Library Cave（Cave 17）。该窟发现时有逾6万件文稿与艺术品，一百多年来学界争论它何时、因何被封闭。作者用碳十四测年，把泥皮地层与最晚一件写本的年代一并纳入贝叶斯模型，以求为实际封闭行为提供直接的年代证据。结果显示，封闭泥皮的年代为校正后公元1002–1022年（95.4%概率），从而把较早的营建与重修段落同最终封闭事件区分开来。作者认为，这一新年代排除了若干与较晚入侵相联系的长期说法，并把争论收束到Return-to-Allegiance Army这一政权及其跨区域佛教网络在十一世纪早期的制度选择上。",
+          "supports": [
+            {
+              "quote": "The Library Cave (Cave 17) at the United Nations Educational, Scientific and Cultural Organization (UNESCO) World Heritage Site of Dunhuang Mogao, discovered with >60,000 manuscripts and artworks",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            },
+            {
+              "quote": "But over a century of scholarship has debated when and why it was concealed",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            },
+            {
+              "quote": "Here we provide direct chronological evidence for the physical act of concealment by radiocarbon dating, integrating plaster stratigraphy and the date of its latest manuscript within Bayesian modeling",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            },
+            {
+              "quote": "The results date the sealing plaster to cal AD 1002–1022 (95.4% probability), distinguishing earlier construction and renovation episodes from the final closure event",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            },
+            {
+              "quote": "The new chronology rejects several long-standing scenarios tied to later invasions and focuses the debate on early 11th-century institutional choices within the polity of Return-to-Allegiance Army and its transregional Buddhist networks",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            }
+          ]
+        },
+        {
+          "text": "把封闭泥皮定在校正后公元1002–1022年，使Library Cave的最终封闭可以与较早的营建、重修分开讨论。作者据此排除若干与较晚入侵相连的说法，并将问题收束到Return-to-Allegiance Army及其跨区域佛教网络在十一世纪早期的制度选择。作者把这一结果写成对实际封闭行为的直接年代证据，并把较早的营建、重修与最终封闭区分开来。",
+          "supports": [
+            {
+              "quote": "The results date the sealing plaster to cal AD 1002–1022 (95.4% probability), distinguishing earlier construction and renovation episodes from the final closure event",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            },
+            {
+              "quote": "The new chronology rejects several long-standing scenarios tied to later invasions and focuses the debate on early 11th-century institutional choices within the polity of Return-to-Allegiance Army and its transregional Buddhist networks",
+              "url": "https://doi.org/10.1073/pnas.2613556123",
+              "source_hash": "44fd577ec8a56ced1be95db61ff8f94379caf810186fc5d02b77f40f4dacc344"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2026-12-25T12:23:10+08:00",
+        "record_digest": "d454060ef83c55040e166ba09408c85fffb370a0520fb8990c57edf2898c7f18",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Crossref公开摘要重读终稿。封闭泥皮年代保留校正后公元1002–1022年及95.4%概率。Dunhuang Mogao、Library Cave（Cave 17）、Return-to-Allegiance Army未自行译写。排除较晚入侵相关说法、收束到该政权十一世纪早期制度选择，均按作者原判断书写。仅据摘要，研究意义保持一段。复核时删去摘要未写的“不是对全部写本重新排定”，并去掉研究意义中对材料程度的说明。"
+      }
+    }
+  ]
+}
