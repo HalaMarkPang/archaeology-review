@@ -1,0 +1,215 @@
+{
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "issue_no": "考古-周刊 · 2027-01-01",
+  "period": "2026-12-25 — 2027-01-01",
+  "source_window": {
+    "start": "2026-12-25",
+    "end": "2027-01-01",
+    "start_at": "2026-12-25T12:00:00+08:00",
+    "end_at": "2027-01-01T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "start_exclusive": true,
+    "end_inclusive": true
+  },
+  "intro": "本期编选在固定周度窗口内公布的考古材料与研究。",
+  "is_sample": false,
+  "records": [
+    {
+      "id": "9c01688b9bf2cc11",
+      "title": "Multitechnique Study of a Ming Dynasty Mural in Huizhou, China: Linking Material Composition to Structural Vulnerabilities",
+      "doi": "10.1111/arcm.70276",
+      "authors": "Yuxuan Gong, Jiaming Li, Chaoyang Li, Yushuai Liu, Puyu Ning, Yu Wang, Jing Huang, Weidong Wang",
+      "published_date": "2026-12-28",
+      "url": "https://doi.org/10.1111/arcm.70276",
+      "publication": "Archaeometry，2026-12-28",
+      "headline": "彩绘直接施于薄层碳酸钙灰泥",
+      "core": "Yuxuan Gong、Jiaming Li、Chaoyang Li、Yushuai Liu、Puyu Ning、Yu Wang、Jing Huang、Weidong Wang考察Huizhou地区Sheng Seng An的壁画。摘要称这组壁画是Huizhou地区少见的现存寺院壁画组合，也是明代画家Huang Zhu目前所知唯一的壁画作品。研究用数字显微、X射线衍射、拉曼光谱、热辅助水解甲基化裂解气相色谱—质谱和高通量测序，考察壁画的层位、材料组成和微生物群落。\n\n层位分析显示结构明显简化：彩绘层直接施于砖支撑体上的薄层碳酸钙灰泥，缺少常规建筑壁画常见的粗泥和细泥预备层。作者写明，这种配置更常见于墓葬壁画。颜料为矿物颜料，包括铅丹、孔雀石、赤铁矿、炭黑、密陀僧和石膏；粘结材料为动物胶。\n\n现场观察表明建筑排水系统失效。区域气候记录推测周边环境总体温暖湿润。检出的微生物组合包含岩画和墓葬壁画中常见报道的类群，并与这种环境背景相容。作者综合这些证据，推测Sheng Seng An壁画所见病害或由结构特征、材料性质与环境因素共同造成。作者写明，这些结果是对上述相互关系的初步评估，并拟作为日后保护考虑的材料参照。",
+      "significance": "这组壁画的层位和材料，使Sheng Seng An寺院壁画的结构特点可以按彩绘层、灰泥层和砖支撑体的关系来讨论。层位分析显示彩绘层直接施于薄层碳酸钙灰泥，缺少常规建筑壁画常见的粗细泥预备层，作者把这种配置写成更常见于墓葬壁画。矿物颜料、动物胶、排水失效、温暖湿润的气候记录，以及与岩画和墓葬壁画常见类群相容的微生物组合，被作者一并用来推测病害或由结构特征、材料性质与环境因素共同造成。作者同时写明这是初步评估。这些结果使Huizhou地区这组明代寺院壁画的制作层位与病害成因，可以对照已报告的材料和现场观察来讨论。",
+      "period": "宋元明",
+      "kind": "研究论文",
+      "material_type": "期刊论文公开摘要",
+      "field": "科技考古",
+      "source_status": "已核对公开摘要",
+      "limits": "仅核对Crossref收录的公开摘要，未见Wiley全文。Wiley页面本次读取超时。摘要把地点写作Sheng Seng An、Huizhou，画家写作Huang Zhu，未给汉字，正文不予译写。文章以层位、材料组成和微生物群落讨论明代寺院壁画，故归入宋元明，领域标为科技考古。",
+      "evidence": [
+        "发表日期为2026-12-28，该日处于窗口起止两个周五之间。Crossref写明published-online为2026-12-28。",
+        "正文所据材料性质：公开摘要。"
+      ],
+      "generation": {
+        "model": "Grok 4.7",
+        "prompt_version": "research-policy-2026-10-30/editorial-contract/weekly-2027-01-01",
+        "generated_at": "2027-01-01T12:28:00+08:00"
+      },
+      "claims": [
+        {
+          "text": "彩绘直接施于薄层碳酸钙灰泥",
+          "supports": [
+            {
+              "quote": "The paint layer was applied directly onto a thin calcium carbonate plaster over the brick support",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            }
+          ]
+        },
+        {
+          "text": "Yuxuan Gong、Jiaming Li、Chaoyang Li、Yushuai Liu、Puyu Ning、Yu Wang、Jing Huang、Weidong Wang考察Huizhou地区Sheng Seng An的壁画。摘要称这组壁画是Huizhou地区少见的现存寺院壁画组合，也是明代画家Huang Zhu目前所知唯一的壁画作品。研究用数字显微、X射线衍射、拉曼光谱、热辅助水解甲基化裂解气相色谱—质谱和高通量测序，考察壁画的层位、材料组成和微生物群落。",
+          "supports": [
+            {
+              "quote": "The murals of Sheng Seng An represent a rare surviving temple mural ensemble in Huizhou region",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "the only known mural work by the eminent Ming Dynasty painter Huang Zhu",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "this study employed an integrated multitechnique approach incorporating digital microscopy",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "X‐ray diffraction (XRD), Raman spectroscopy",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "pyrolysis‐gas chromatography/mass spectrometry with thermally assisted hydrolysis and methylation (THM‐Py‐GC/MS), and high‐throughput sequencing (HTS)",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "To investigate the mural's stratigraphy, material composition, and microbial community",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            }
+          ]
+        },
+        {
+          "text": "层位分析显示结构明显简化：彩绘层直接施于砖支撑体上的薄层碳酸钙灰泥，缺少常规建筑壁画常见的粗泥和细泥预备层。作者写明，这种配置更常见于墓葬壁画。颜料为矿物颜料，包括铅丹、孔雀石、赤铁矿、炭黑、密陀僧和石膏；粘结材料为动物胶。",
+          "supports": [
+            {
+              "quote": "Stratigraphic analysis reveals a markedly simplified structure",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "The paint layer was applied directly onto a thin calcium carbonate plaster over the brick support",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "lacking the preparatory coarse and fine mud layers typical of conventional architectural murals",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "a configuration more commonly associated with tomb murals",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "The pigments are mineral‐based (red lead, malachite, hematite, carbon black, litharge, gypsum), and the binding medium is animal glue",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            }
+          ]
+        },
+        {
+          "text": "现场观察表明建筑排水系统失效。区域气候记录推测周边环境总体温暖湿润。检出的微生物组合包含岩画和墓葬壁画中常见报道的类群，并与这种环境背景相容。作者综合这些证据，推测Sheng Seng An壁画所见病害或由结构特征、材料性质与环境因素共同造成。作者写明，这些结果是对上述相互关系的初步评估，并拟作为日后保护考虑的材料参照。",
+          "supports": [
+            {
+              "quote": "Field observations indicate failure of the building's drainage system",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "regional climatic records suggest generally warm and humid conditions in the surrounding environment",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "The detected microbial assemblages include taxa commonly reported from rock art and tomb murals and are compatible with such an environmental context",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "these lines of evidence suggest that the deterioration observed on the Sheng Seng An murals likely results from a combination of structural features, material properties, and environmental factors",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "These findings provide a preliminary assessment of these interrelationships and are intended to serve as a material reference for future conservation considerations",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            }
+          ]
+        },
+        {
+          "text": "这组壁画的层位和材料，使Sheng Seng An寺院壁画的结构特点可以按彩绘层、灰泥层和砖支撑体的关系来讨论。层位分析显示彩绘层直接施于薄层碳酸钙灰泥，缺少常规建筑壁画常见的粗细泥预备层，作者把这种配置写成更常见于墓葬壁画。矿物颜料、动物胶、排水失效、温暖湿润的气候记录，以及与岩画和墓葬壁画常见类群相容的微生物组合，被作者一并用来推测病害或由结构特征、材料性质与环境因素共同造成。作者同时写明这是初步评估。这些结果使Huizhou地区这组明代寺院壁画的制作层位与病害成因，可以对照已报告的材料和现场观察来讨论。",
+          "supports": [
+            {
+              "quote": "The paint layer was applied directly onto a thin calcium carbonate plaster over the brick support",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "lacking the preparatory coarse and fine mud layers typical of conventional architectural murals",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "a configuration more commonly associated with tomb murals",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "The pigments are mineral‐based (red lead, malachite, hematite, carbon black, litharge, gypsum), and the binding medium is animal glue",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "Field observations indicate failure of the building's drainage system",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "regional climatic records suggest generally warm and humid conditions in the surrounding environment",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "taxa commonly reported from rock art and tomb murals and are compatible with such an environmental context",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "these lines of evidence suggest that the deterioration observed on the Sheng Seng An murals likely results from a combination of structural features, material properties, and environmental factors",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            },
+            {
+              "quote": "These findings provide a preliminary assessment of these interrelationships",
+              "url": "https://doi.org/10.1111/arcm.70276",
+              "source_hash": "4d2f3ca3b4db963f786811248cd5848d13e1410e6c8df6efe8d04e0d07c9dad9"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewer_type": "model",
+        "reviewer": "Grok 4.7（本任务，最终稿逐篇复核）",
+        "reviewed_at": "2027-01-01T12:32:00+08:00",
+        "record_digest": "e5d2d8aaa9471a29462161825c53eb747fa4a1b94255c539a43d6dc5454f1a82",
+        "claims_supported": true,
+        "uncertainty_preserved": true,
+        "scope_confirmed": true,
+        "sources_checked": true,
+        "review_note": "对照Crossref公开摘要重读终稿。标题改为“彩绘直接施于薄层碳酸钙灰泥”，与paint layer applied directly onto a thin calcium carbonate plaster一致。气候一句由“提示”改为“推测”，对应suggest。病害成因保留“推测”“或”，微生物组合保留“相容”，结果保留“初步评估”。Sheng Seng An、Huizhou、Huang Zhu未补汉字。仅读摘要，未见Wiley全文。"
+      }
+    }
+  ]
+}
